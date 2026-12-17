@@ -1,0 +1,138 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 34%, #084856 0%, #042F39 58%, #021B22 100%);
+      color: #F4F7F9;
+      font-family: 'IBM Plex Sans Arabic', sans-serif;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(6, 163, 172, 0.12) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(6, 163, 172, 0.12) 1px, transparent 1px);
+      background-size: 90px 90px;
+      opacity: 0.65;
+    }
+    .stage {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 200px 80px 360px;
+      gap: 34px;
+      text-align: center;
+    }
+    .logo-ring {
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #D8E1E7;
+      box-shadow: 0 18px 46px rgba(1, 14, 18, 0.68), 0 0 0 6px rgba(6, 163, 172, 0.28);
+      background: #F4F7F9;
+    }
+    .logo-ring img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.1);
+      display: block;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 26px;
+      border-radius: 999px;
+      background: rgba(3, 108, 119, 0.5);
+      border: 1.5px solid #3CDEDE;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 22px;
+      font-weight: 700;
+      color: #3CDEDE;
+      direction: ltr;
+    }
+    .headline {
+      font-family: 'Cairo', sans-serif;
+      font-size: 66px;
+      font-weight: 800;
+      line-height: 1.28;
+      color: #F4F7F9;
+      max-width: 880px;
+    }
+    .endpoint-box {
+      direction: ltr;
+      width: 820px;
+      padding: 28px 34px;
+      border-radius: 22px;
+      background: #021C24;
+      border: 1.5px solid rgba(6, 163, 172, 0.55);
+      box-shadow: 0 22px 52px rgba(1, 14, 18, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 24px;
+    }
+    .method {
+      padding: 6px 16px;
+      border-radius: 10px;
+      background: rgba(6, 163, 172, 0.25);
+      color: #3CDEDE;
+      font-weight: 700;
+    }
+    .status {
+      color: #22C59E;
+      font-weight: 700;
+    }
+    .cta {
+      margin-top: 12px;
+      padding: 16px 52px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #06A3AC, #036C77);
+      border: 1.5px solid #3CDEDE;
+      font-family: 'Cairo', sans-serif;
+      font-size: 44px;
+      font-weight: 800;
+      color: #F4F7F9;
+    }
+  </style>
+
+  <div id="root" data-composition-id="card" data-width="1080" data-height="1920">
+    <div class="grid-bg" data-layout-ignore></div>
+    <div class="stage">
+      <div id="card-logo" class="logo-ring" data-layout-allow-overflow>
+        <img src="assets/brand/codera-logo.jpg" alt="CODERA" />
+      </div>
+      <div id="card-pill" class="pill" data-var-text="badge">HYPERFRAMES · CODERA ENGINE</div>
+      <h1 id="card-title" class="headline">
+        كيف يربط <bdi dir="ltr" style="color: #3CDEDE">API</bdi> تطبيقك بالسيرفر بثوانٍ؟
+      </h1>
+      <div id="card-endpoint" class="endpoint-box">
+        <span class="method">GET</span>
+        <span style="color: #D8E1E7" data-var-text="endpoint">/v1/codera/status</span>
+        <span class="status" data-var-text="status">200 OK · 38ms</span>
+      </div>
+      <div id="card-cta" class="cta" data-var-text="cta">تابع كوديرا</div>
+    </div>
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#card-logo', { opacity: 0.45, scale: 0.88 }, { opacity: 1, scale: 1, duration: 0.55, ease: 'power3.out' }, 0);
+    tl.fromTo('#card-pill', { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power3.out' }, 0.2);
+    tl.fromTo('#card-title', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.45);
+    tl.fromTo('#card-endpoint', { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.9);
+    tl.fromTo('#card-cta', { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power3.out' }, 1.65);
+    window.__timelines['card'] = tl;
+  </script>
+</template>

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0",
+  "studio": {
+    "name": "CODERA Studio",
+    "nameAr": "استوديو كوديرا",
+    "brandName": "CODERA",
+    "brandNameAr": "كوديرا",
+    "subtitle": "SOFTWARE ENGINEERING TEAM",
+    "slugPrefix": "codera",
+    "taglineAr": "هندسة البرمجيات والذكاء الاصطناعي بأسلوب بصري احترافي",
+    "closingCtaAr": "تابع كوديرا",
+    "language": "ar",
+    "direction": "rtl",
+    "contentType": "technical-engineering"
+  },
+  "brand": {
+    "logoFile": "brand/codera-logo.jpg",
+    "logoSourcePath": "assets/brand/codera-logo.jpg",
+    "showWatermark": true,
+    "watermarkPosition": "top-right",
+    "watermarkHeight": 64,
+    "watermarkOpacity": 0.88,
+    "showProgressBar": true,
+    "outroEnabled": true,
+    "outroMode": "codera-cta",
+    "outroDurationSec": 3.0,
+    "colors": {
+      "primaryTurquoise": "#06A3AC",
+      "brightTurquoise": "#3CDEDE",
+      "darkTurquoise": "#036C77",
+      "darkBackground": "#042F39",
+      "metallicGray": "#788895",
+      "silver": "#A4B3C0",
+      "lightSilver": "#D8E1E7",
+      "offWhite": "#F4F7F9"
+    },
+    "forbiddenColors": [
+      "purple",
+      "violet",
+      "magenta"
+    ]
+  },
+  "typography": {
+    "arabicPrimary": "IBM Plex Sans Arabic",
+    "arabicDisplay": "Cairo",
+    "codeMono": "JetBrains Mono",
+    "fallbackArabic": "'IBM Plex Sans Arabic', 'Cairo', 'Segoe UI', 'Tahoma', sans-serif",
+    "fallbackMono": "'JetBrains Mono', 'Cascadia Code', 'Consolas', monospace"
+  },
+  "video": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "format": "mp4",
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "targetDurationSec": {
+      "min": 30,
+      "max": 60
+    },
+    "platforms": [
+      "Instagram Reels",
+      "TikTok",
+      "YouTube Shorts"
+    ]
+  },
+  "publishing": {
+    "closingCta": "تابع كوديرا",
+    "hashtags": [
+      "#كوديرا",
+      "#CODERA",
+      "#برمجة",
+      "#هندسة_البرمجيات",
+      "#ذكاء_اصطناعي",
+      "#تقنية"
+    ]
+  }
+}

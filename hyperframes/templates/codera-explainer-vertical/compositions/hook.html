@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 34%, #084856 0%, #042F39 58%, #021B22 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 220px 84px 360px;
+      gap: 32px;
+      text-align: center;
+    }
+    .hook-badge {
+      padding: 10px 26px;
+      border-radius: 999px;
+      background: rgba(3, 108, 119, 0.52);
+      border: 1.5px solid #3CDEDE;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 22px;
+      font-weight: 700;
+      color: #3CDEDE;
+      direction: ltr;
+    }
+    .hook-title {
+      font-family: 'Cairo', sans-serif;
+      font-size: 70px;
+      font-weight: 800;
+      line-height: 1.26;
+      color: #F4F7F9;
+      max-width: 840px;
+    }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hook-badge" class="hook-badge" data-var-text="badge">SOFTWARE ENGINEERING · CODERA</div>
+    <h1 id="hook-title" class="hook-title" data-var-text="hookTitle">لماذا يبطئ استعلام SQL تطبيقك؟</h1>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#hook-badge', { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power3.out' }, 0);
+    tl.fromTo('#hook-title', { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }, 0.25);
+    window.__timelines['hook'] = tl;
+  </script>
+</template>

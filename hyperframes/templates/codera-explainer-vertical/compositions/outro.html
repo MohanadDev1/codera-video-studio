@@ -1,0 +1,55 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 42%, #084856 0%, #042F39 58%, #021B22 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 200px 80px 360px;
+      gap: 38px;
+      text-align: center;
+    }
+    .outro-logo {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #D8E1E7;
+      box-shadow: 0 20px 52px rgba(1, 14, 18, 0.72), 0 0 0 6px rgba(6, 163, 172, 0.28);
+      background: #F4F7F9;
+    }
+    .outro-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.1);
+      display: block;
+    }
+    .outro-cta {
+      padding: 18px 56px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #06A3AC, #036C77);
+      border: 1.5px solid #3CDEDE;
+      font-family: 'Cairo', sans-serif;
+      font-size: 50px;
+      font-weight: 800;
+      color: #F4F7F9;
+    }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1080" data-height="1920">
+    <div id="outro-logo" class="outro-logo" data-layout-allow-overflow>
+      <img src="assets/brand/codera-logo.jpg" alt="CODERA" />
+    </div>
+    <div id="outro-cta" class="outro-cta" data-var-text="cta">تابع كوديرا</div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#outro-logo', { opacity: 0.4, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'power3.out' }, 0);
+    tl.fromTo('#outro-cta', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power3.out' }, 0.35);
+    window.__timelines['outro'] = tl;
+  </script>
+</template>
