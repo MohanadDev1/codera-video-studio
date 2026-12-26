@@ -27,3 +27,20 @@ export type { CoderaSocialCoverProps } from './CoderaSocialCover';
 
 export { CoderaIntroSting } from './CoderaIntroSting';
 export type { CoderaIntroStingProps } from './CoderaIntroSting';
+
+export {
+  EditorialCollageStage,
+  TornPaperCutout,
+  HandDrawnAnnotation,
+} from './EditorialCollageStage';
+export type {
+  EditorialCollageStageProps,
+  TornPaperCutoutProps,
+  HandDrawnAnnotationProps,
+} from './EditorialCollageStage';
+
+export { DeviceMockup3D } from './DeviceMockup3D';
+export type { DeviceMockup3DProps } from './DeviceMockup3D';
+
+export { ThreeGlassStage } from './ThreeGlassStage';
+export type { ThreeGlassStageProps } from './ThreeGlassStage';

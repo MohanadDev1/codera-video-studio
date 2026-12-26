@@ -161,6 +161,11 @@ export {
   TechConceptCard,
   CoderaSocialCover,
   CoderaIntroSting,
+  EditorialCollageStage,
+  TornPaperCutout,
+  HandDrawnAnnotation,
+  DeviceMockup3D,
+  ThreeGlassStage,
 } from './codera';
 export type {
   CoderaHookCardProps,
@@ -183,4 +188,9 @@ export type {
   TechConceptCardProps,
   CoderaSocialCoverProps,
   CoderaIntroStingProps,
+  EditorialCollageStageProps,
+  TornPaperCutoutProps,
+  HandDrawnAnnotationProps,
+  DeviceMockup3DProps,
+  ThreeGlassStageProps,
 } from './codera';

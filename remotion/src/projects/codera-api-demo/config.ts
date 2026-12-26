@@ -2,12 +2,12 @@ import { STUDIO_DEFAULTS, secToFrames } from '../../shared';
 
 const TRANS = 12; // 0.40s smooth transition overlap
 
-const s1 = secToFrames(5.2); // 156f
-const s2 = secToFrames(8.4); // 252f
-const s3 = secToFrames(7.4); // 222f
-const s4 = secToFrames(6.4); // 192f
-const s5 = secToFrames(5.4); // 162f
-const s6 = secToFrames(3.2); // 96f
+const s1 = secToFrames(5.2, 30); // 156f
+const s2 = secToFrames(8.4, 30); // 252f
+const s3 = secToFrames(7.4, 30); // 222f
+const s4 = secToFrames(6.4, 30); // 192f
+const s5 = secToFrames(5.4, 30); // 162f
+const s6 = secToFrames(3.2, 30); // 96f
 
 // Effective total in TransitionSeries = sum(scenes) - 5 * TRANS
 const totalFrames = s1 + s2 + s3 + s4 + s5 + s6 - 5 * TRANS; // 1020f = 34.0s exact!
@@ -17,7 +17,7 @@ export const CODERA_API_DEMO_CONFIG = {
   coverSlug: 'codera-api-demo-cover',
   titleAr: 'ما هو الـ API وكيف يعمل؟',
   topicEn: 'REST API · BACKEND',
-  fps: STUDIO_DEFAULTS.fps,
+  fps: 30,
   width: STUDIO_DEFAULTS.width,
   height: STUDIO_DEFAULTS.height,
   transitionFrames: TRANS,

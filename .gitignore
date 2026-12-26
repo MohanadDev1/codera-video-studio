@@ -26,6 +26,7 @@ renders/*
 !renders/.gitkeep
 previews/*
 !previews/.gitkeep
+references/
 remotion/out/*
 !remotion/out/.gitkeep
 media/archive/*.zip

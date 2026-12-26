@@ -303,7 +303,7 @@ function runCli() {
   const outArg = args.find((a) => a.startsWith('--out='));
   const outFilename = outArg ? outArg.slice('--out='.length) : 'voiceover.wav';
   const fpsArg = args.find((a) => a.startsWith('--fps='));
-  const fps = fpsArg ? Math.max(15, Math.min(120, Number(fpsArg.slice('--fps='.length)) || 30)) : 30;
+  const fps = fpsArg ? Math.max(15, Math.min(120, Number(fpsArg.slice('--fps='.length)) || 60)) : 60;
   const moodArg = args.find((a) => a.startsWith('--mood='));
   const moodRaw = moodArg ? moodArg.slice('--mood='.length).trim().toLowerCase() : 'serenity';
   const mood = Object.prototype.hasOwnProperty.call(ATMOSPHERE_MOODS, moodRaw) ? moodRaw : 'serenity';

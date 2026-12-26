@@ -37,7 +37,7 @@ Drop source assets into `media/inbox/`, `media/footage/`, or `media/audio/`:
 4. **Visual Concept Selection** — Choose exact components (`CoderaHookCard`, `ArchitectureDiagram`, `AnimatedCodeBlock`, `AnimatedTerminal`, `TechComparisonSplit`, `AnimatedStatCard`) or HyperFrames HTML canvas.
 5. **Motion Graphics Production (`/motion-graphics`)** — Assemble scenes with purposeful physics, camera choreography, and clean CODERA transitions.
 6. **Animated Arabic RTL Captions (`/captions`)** — Run local Whisper (`whisper_transcribe.py`) to produce synced word-by-word `<CoderaCaptions />` with isolated LTR technical terms.
-7. **Sound Design** — Layer verified CC0 UI/tech SFX (`remotion/public/sfx/studio/` & `tech/`) via `<FadedSfxTrack />` with zero audio clicks.
+7. **Sound Design** — Layer the official CODERA Signature SFX Pack (`remotion/public/sfx/codera/` via `BRAND_THEME.assets.coderaSfx`, complemented by `studio/` & `tech/`) using `<FadedSfxTrack />` with zero audio clicks.
 8. **Browser Preview (`/preview`)** — Preview interactively via Remotion Studio (`npm.cmd run preview`) or `hyperframes preview`.
 9. **Quality Assurance (`/video-qa`)** — Run `typecheck`, `lint:policy`, safe-zone stills inspection (`fast-qa-stills.mjs --safezones`), and visual review for clipping, RTL alignment, and palette compliance.
 10. **Final Render & Publish Pack (`/render`)** — Export `renders/<slug>.mp4` (`1080×1920`, `30fps`, `H.264`, `AAC`, `+faststart`), export 9:16 cover PNG (`/create-cover`), verify with `ffprobe`, and generate `renders/<slug>-publish.md`.

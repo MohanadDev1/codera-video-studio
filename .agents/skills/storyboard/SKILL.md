@@ -6,8 +6,10 @@ description: Analyze a technical topic or script and author a bespoke scene-by-s
 # `/storyboard` — CODERA Technical Storyboard Generator
 
 ## Rules
-- Target **30–60 seconds** (`1080×1920`, `30fps`) unless requested otherwise.
-- Design a **strong hook inside the first 3 seconds** (Frame 0 visual motion — zero blank intro).
+- Target **30–60 seconds** (`1080×1920`, `60fps`) unless requested otherwise.
+- Follow the **CODERA Hybrid Motion Design** preset (Mixed-Media Editorial Collage, Cinematic Motion, 3D Glass/Metallic, UI/UX 3D Device Mockups, Kinetic Type, Technical Explainers), alternating dark/light scenes and avoiding repetitive layouts.
+- Design a **powerful visual hook inside the first 1 second** (Frame 0 visual motion — zero blank intro) with meaningful visual beats every **1–3 seconds**.
+- Do NOT include background music unless explicitly requested (use `coderaSfx` + voice-ducked SFX only).
 - Match every scene's visual metaphor to its exact engineering meaning (never repeat the same template layout across scenes):
   - Data flow / APIs / microservices -> `ArchitectureDiagram`
   - Implementation / syntax -> `AnimatedCodeBlock`

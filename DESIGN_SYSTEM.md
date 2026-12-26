@@ -63,6 +63,9 @@ Calibrated simultaneously for **Instagram Reels**, **TikTok**, and **YouTube Sho
 |---|---|
 | `CoderaFonts` | Deterministic offline font preloader (`IBM Plex Sans Arabic`, `Cairo`, `JetBrains Mono`) |
 | `CameraRig` & `CinemaCameraShell` | Subtle 3D perspective stage, precision dot-grid canvas, controlled lighting & parallax |
+| `EditorialCollageStage` / `TornPaperCutout` / `HandDrawnAnnotation` | Mixed-media editorial collage, alternating light/dark stages, B&W photo + teal accent, torn paper/stickers, film grain, hand-drawn callouts |
+| `DeviceMockup3D` | 3D-perspective phone/browser mockups with glass reflections & exploded-view layer stack |
+| `ThreeGlassStage` | Deterministic `@remotion/three` + GLSL shader stage with floating 3D glass & metallic objects |
 | `CoderaHookCard` | Immediate Frame-0 hook with category pill, kinetic Arabic headline, highlighted tech term |
 | `ArchitectureDiagram` | Animated multi-node request/response flow with moving data packets & active state glow |
 | `AnimatedCodeBlock` | Progressive syntax-highlighted code editor (CODERA turquoise/silver syntax) + Arabic line callouts |

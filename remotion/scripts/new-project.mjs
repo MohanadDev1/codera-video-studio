@@ -46,7 +46,7 @@ fs.mkdirSync(inputDir, { recursive: true });
 
 fs.writeFileSync(
   path.join(projDir, 'storyboard.md'),
-  `# ${titleAr} (${slug})\n\n- **Brand:** CODERA\n- **Format:** 1080×1920 (9:16), 30fps\n- **Closing CTA:** تابع كوديرا\n\n## Scene Plan\n\n1. **00:00–00:04 — Hook:** Opening technical hook + kinetic headline\n2. **00:04–00:20 — Visual Explanation:** Architecture / Code / Terminal animation\n3. **00:20–00:30 — Takeaway & Outro:** Practical takeaway + CODERA Outro ("تابع كوديرا")\n`,
+  `- **Brand:** CODERA\n- **Preset:** Premium Hybrid Motion Design\n- **Format:** 1080×1920 (9:16), 60fps\n- **Closing CTA:** تابع كوديرا\n\n## Scene Plan\n\n1. **00:00–00:04 — Hook:** Opening technical hook + kinetic headline\n2. **00:04–00:20 — Visual Explanation:** Editorial Collage / 3D / UI Mockup / Diagram\n3. **00:20–00:30 — Takeaway & Outro:** Practical takeaway + CODERA Outro ("تابع كوديرا")\n`,
   'utf8'
 );
 

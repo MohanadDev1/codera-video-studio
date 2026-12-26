@@ -51,7 +51,7 @@
     "aspectRatio": "9:16",
     "width": 1080,
     "height": 1920,
-    "fps": 30,
+    "fps": 60,
     "format": "mp4",
     "videoCodec": "h264",
     "audioCodec": "aac",
@@ -64,6 +64,18 @@
       "TikTok",
       "YouTube Shorts"
     ]
+  },
+  "creativeDirection": {
+    "preset": "hybrid-motion-design",
+    "backgroundMusicByDefault": false,
+    "styleMix": {
+      "mixedMediaEditorialCollage": 0.3,
+      "cinematicMotionGraphics": 0.2,
+      "threeDMotionDesign": 0.15,
+      "premiumUiUxMotion": 0.15,
+      "kineticTypography": 0.1,
+      "technicalExplainerAnimation": 0.1
+    }
   },
   "publishing": {
     "closingCta": "تابع كوديرا",

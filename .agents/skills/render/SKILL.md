@@ -1,6 +1,6 @@
 ---
 name: render
-description: Export final broadcast-ready 1080x1920 30fps H.264/AAC MP4 videos from Remotion or HyperFrames and generate the CODERA publishing pack.
+description: Export final broadcast-ready 1080x1920 60fps H.264/AAC MP4 videos from Remotion or HyperFrames and generate the CODERA publishing pack.
 ---
 
 # `/render` — Final CODERA Broadcast Video Render

@@ -60,6 +60,18 @@ export interface StudioConfig {
     readonly targetDurationSec: { readonly min: number; readonly max: number };
     readonly platforms: readonly string[];
   };
+  readonly creativeDirection: {
+    readonly preset: 'hybrid-motion-design';
+    readonly backgroundMusicByDefault: boolean;
+    readonly styleMix: {
+      readonly mixedMediaEditorialCollage: number;
+      readonly cinematicMotionGraphics: number;
+      readonly threeDMotionDesign: number;
+      readonly premiumUiUxMotion: number;
+      readonly kineticTypography: number;
+      readonly technicalExplainerAnimation: number;
+    };
+  };
   readonly publishing: {
     readonly closingCta: string;
     readonly hashtags: readonly string[];
