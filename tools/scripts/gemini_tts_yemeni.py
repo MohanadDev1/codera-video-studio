@@ -28,6 +28,7 @@ from google import genai
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 VOICE_CACHE_PATH = REPO_ROOT / ".gemini-voice-cache.json"
+STUDIO_CONFIG_PATH = REPO_ROOT / "remotion" / "studio.config.json"
 
 DEFAULT_YEMENI_PERSONA = (
     "A warm, natural, charismatic young Yemeni male software engineer in his late 20s "
@@ -43,6 +44,21 @@ DEFAULT_DELIVERY_STYLE = (
 ASCII_TECH_RE = re.compile(r"^[A-Za-z0-9_./:\-+<>#()]+$")
 
 
+def load_studio_voice_defaults() -> tuple[str | None, str]:
+    if STUDIO_CONFIG_PATH.exists():
+        try:
+            cfg = json.loads(STUDIO_CONFIG_PATH.read_text(encoding="utf-8"))
+            vo = cfg.get("voiceover", {})
+            voice = vo.get("defaultVoice")
+            style = vo.get("defaultDeliveryStyle") or DEFAULT_DELIVERY_STYLE
+            if isinstance(voice, str) and voice.strip():
+                return voice.strip(), str(style)
+            return None, str(style)
+        except Exception:
+            pass
+    return None, DEFAULT_DELIVERY_STYLE
+
+
 def load_cached_voice_id() -> str | None:
     if VOICE_CACHE_PATH.exists():
         try:
@@ -56,8 +72,15 @@ def load_cached_voice_id() -> str | None:
 
 
 def save_cached_voice_id(voice_id: str) -> None:
+    existing = {}
+    if VOICE_CACHE_PATH.exists():
+        try:
+            existing = json.loads(VOICE_CACHE_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            existing = {}
+    existing["yemeni_codera_voice_id"] = voice_id
     VOICE_CACHE_PATH.write_text(
-        json.dumps({"yemeni_codera_voice_id": voice_id}, indent=2),
+        json.dumps(existing, indent=2, ensure_ascii=False),
         encoding="utf-8",
     )
 
@@ -67,6 +90,9 @@ def resolve_yemeni_voice(client: genai.Client, explicit_voice: str | None, recre
         return explicit_voice
 
     if not recreate:
+        cfg_voice, _ = load_studio_voice_defaults()
+        if cfg_voice:
+            return cfg_voice
         cached = load_cached_voice_id()
         if cached:
             return cached
@@ -147,7 +173,7 @@ def main() -> int:
     parser.add_argument("--text", help="Verbatim Yemeni Arabic narration script")
     parser.add_argument("--file", help="Path to UTF-8 text file containing narration script")
     parser.add_argument("--voice", help="Explicit Gemini voice name or voice_<id> override")
-    parser.add_argument("--style", default=DEFAULT_DELIVERY_STYLE, help="Turn-level delivery style")
+    parser.add_argument("--style", default=None, help="Turn-level delivery style")
     parser.add_argument("--model", default="gemini-3.8-flash-tts", help="Gemini TTS model")
     parser.add_argument("--recreate-voice", action="store_true", help="Design a fresh Yemeni voice persona")
     parser.add_argument("--master", action="store_true", help="Pipe output into remotion/scripts/prepare-audio.mjs (-14.5 LUFS, 60fps)")
@@ -172,13 +198,15 @@ def main() -> int:
 
     client = genai.Client(api_key=api_key, http_options={"api_version": "v1beta"})
     voice = resolve_yemeni_voice(client, args.voice, args.recreate_voice)
+    _, cfg_style = load_studio_voice_defaults()
+    delivery_style = args.style or cfg_style
 
     out_wav = (
         Path(args.out).resolve()
         if args.out
         else REPO_ROOT / "media" / "audio" / f"{args.slug}-gemini-raw.wav"
     )
-    synthesize_wav(client, script_text, voice, args.style, args.model, out_wav)
+    synthesize_wav(client, script_text, voice, delivery_style, args.model, out_wav)
     print(f"[CODERA Gemini TTS] Synthesized WAV ({out_wav.stat().st_size} bytes) -> {out_wav} (voice={voice})")
 
     if args.master and not args.test_only:
