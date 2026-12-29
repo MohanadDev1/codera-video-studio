@@ -65,6 +65,9 @@
     "provider": "gemini-tts",
     "model": "gemini-3.8-flash-tts",
     "dialect": "ar-YE",
+    "defaultVoice": "voice_5n0j9opd1v04",
+    "defaultVoiceName": "يمني تقني دافئ وطبيعي (CODERA Yemeni Tech Narrator)",
+    "defaultDeliveryStyle": "natural conversational Yemeni Arabic, warm, clear, friendly and confident",
     "style": "natural everyday Yemeni Arabic (بالبلدي باللهجة اليمنية) with fluent English technical pronunciation",
     "loudnessLufs": -14.5,
     "truePeakDbfs": -1.5

@@ -49,6 +49,17 @@ export interface StudioConfig {
     readonly fallbackArabic: string;
     readonly fallbackMono: string;
   };
+  readonly voiceover?: {
+    readonly provider: string;
+    readonly model: string;
+    readonly dialect: string;
+    readonly defaultVoice?: string;
+    readonly defaultVoiceName?: string;
+    readonly defaultDeliveryStyle?: string;
+    readonly style: string;
+    readonly loudnessLufs: number;
+    readonly truePeakDbfs: number;
+  };
   readonly video: {
     readonly aspectRatio: '9:16' | '16:9' | '1:1' | '4:5';
     readonly width: number;
