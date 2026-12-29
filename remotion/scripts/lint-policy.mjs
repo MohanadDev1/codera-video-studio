@@ -17,11 +17,29 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REMOTION_ROOT = path.resolve(__dirname, '..');
+const REPO_ROOT = path.resolve(REMOTION_ROOT, '..');
+
+const CARTOON_CHAR_RE = /\b(cartoon character|mascot|virtual presenter|3d avatar|pixar character|disney character|branded human character)\b/i;
+const MOTION_ENGINE_NAMES = [
+  'AnimatedMapTimeline',
+  'ExplodedTechAssembly',
+  'KineticDataFlow',
+  'MorphingGeometryStage',
+  'RealisticWebShowcase',
+  'AnimatedCodeBlock',
+  'AnimatedTerminal',
+  'ArchitectureDiagram',
+  'DeviceMockup3D',
+  'ThreeGlassStage',
+  'EditorialCollageStage',
+  'TechComparisonSplit',
+];
 
 function walkFiles(dir) {
   const out = [];
@@ -66,7 +84,7 @@ function lintSourceFiles(dir, issues, push) {
   }
 }
 
-function lintProject(slug) {
+function lintProject(slug, strictV4 = false) {
   const projDir = path.join(REMOTION_ROOT, 'src', 'projects', slug);
   const issues = [];
   const push = (severity, rule, file, message) =>
@@ -78,6 +96,9 @@ function lintProject(slug) {
   }
 
   const storyboard = path.join(projDir, 'storyboard.md');
+  const storyboardJsonPath = path.join(projDir, 'storyboard.json');
+  const isV4Project = strictV4 || fs.existsSync(storyboardJsonPath);
+
   if (!fs.existsSync(storyboard)) {
     push('warning', 'STORYBOARD_MISSING', storyboard, 'Recommended storyboard.md is missing.');
   }
@@ -97,6 +118,51 @@ function lintProject(slug) {
 
   lintSourceFiles(projDir, issues, push);
 
+  // v4.0 Mandatory Quality Control Gates (enforced for all new v4.0 projects or --strict-v4)
+  if (isV4Project) {
+    // 1. No cartoon characters / mascots / avatars / virtual presenters
+    const checkDocs = [storyboard, storyboardJsonPath, ...walkFiles(projDir)];
+    for (const f of checkDocs) {
+      if (fs.existsSync(f)) {
+        const content = fs.readFileSync(f, 'utf8');
+        if (CARTOON_CHAR_RE.test(content)) {
+          push('error', 'FORBIDDEN_CARTOON_CHARACTER', f, 'Cartoon characters, mascots, avatars, or virtual presenters are forbidden in v4.0.');
+        }
+      }
+    }
+
+    // 2. Motion graphics diversity check (prevent static slideshow-only compositions)
+    const combinedSrc = walkFiles(projDir).map((f) => fs.readFileSync(f, 'utf8')).join('\n');
+    const usedEngines = MOTION_ENGINE_NAMES.filter((name) => combinedSrc.includes(name));
+    const hasCustomSvgMotion = /<svg\b/.test(combinedSrc) && /(interpolate|spring)\s*\(/.test(combinedSrc);
+    if (usedEngines.length < 2 && !hasCustomSvgMotion) {
+      push(
+        'error',
+        'INSUFFICIENT_MOTION_DIVERSITY',
+        mainTsx,
+        `Project uses only ${usedEngines.length} motion engine(s) (${usedEngines.join(', ') || 'none'}). v4.0 requires >= 2 distinct genuine motion-graphics engines or animated SVG/3D motion.`
+      );
+    }
+
+    // 3. Perceptual visual asset deduplication gate via asset_registry.py
+    const regScript = path.join(REPO_ROOT, 'tools', 'scripts', 'asset_registry.py');
+    if (fs.existsSync(regScript)) {
+      try {
+        execFileSync('python3', [regScript, '--audit', slug, '--json'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+      } catch (err) {
+        const stdout = String(err?.stdout || '');
+        try {
+          const parsed = JSON.parse(stdout);
+          for (const iss of parsed.issues || []) {
+            push('error', iss.type || 'ASSET_DUPLICATION', projDir, iss.message);
+          }
+        } catch {
+          push('error', 'ASSET_AUDIT_FAILED', projDir, `Visual asset registry audit failed for ${slug}.`);
+        }
+      }
+    }
+  }
+
   return issues;
 }
 
@@ -112,6 +178,7 @@ function lintSharedLibrary() {
 const args = process.argv.slice(2);
 const projectsRoot = path.join(REMOTION_ROOT, 'src', 'projects');
 const checkAll = args.includes('--all');
+const strictV4 = args.includes('--strict-v4');
 const checkShared = args.includes('--shared') || checkAll;
 const slugs = checkAll
   ? fs
@@ -121,7 +188,7 @@ const slugs = checkAll
   : args.filter((a) => !a.startsWith('--'));
 
 if (slugs.length === 0 && !checkShared) {
-  console.log('Usage: node scripts/lint-policy.mjs <slug> | --all | --shared');
+  console.log('Usage: node scripts/lint-policy.mjs <slug> [--strict-v4] | --all | --shared');
   process.exit(1);
 }
 
@@ -145,7 +212,7 @@ if (checkShared) {
 }
 
 for (const slug of slugs) {
-  const issues = lintProject(slug);
+  const issues = lintProject(slug, strictV4);
   const errs = issues.filter((i) => i.severity === 'error');
   const warns = issues.filter((i) => i.severity === 'warning');
   totalErrors += errs.length;

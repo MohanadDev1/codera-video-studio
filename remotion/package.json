@@ -16,7 +16,10 @@
     "typecheck": "node scripts/run-tool.mjs tsc --noEmit",
     "audio:prep": "node scripts/prepare-audio.mjs",
     "capture:web": "python3 ../tools/scripts/capture_web_asset.py",
-    "tts:yemeni": "python3 ../tools/scripts/gemini_tts_yemeni.py"
+    "tts:yemeni": "python3 ../tools/scripts/gemini_tts_yemeni.py",
+    "script:analyze": "python3 ../tools/scripts/analyze_script.py",
+    "assets:rebuild": "python3 ../tools/scripts/asset_registry.py --rebuild",
+    "assets:audit": "python3 ../tools/scripts/asset_registry.py --audit"
   },
   "dependencies": {
     "@react-three/fiber": "^8.17.10",

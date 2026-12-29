@@ -169,6 +169,10 @@ export {
   RealisticWebShowcase,
   Cinematic3DStage,
   BrandCrest,
+  AnimatedMapTimeline,
+  ExplodedTechAssembly,
+  KineticDataFlow,
+  MorphingGeometryStage,
 } from './codera';
 export type {
   CoderaHookCardProps,
@@ -201,4 +205,9 @@ export type {
   RealisticWebShowcaseProps,
   Cinematic3DStageProps,
   BrandCrestProps,
+  MapWaypoint,
+  AnimatedMapTimelineProps,
+  ExplodedTechAssemblyProps,
+  KineticDataFlowProps,
+  MorphingGeometryStageProps,
 } from './codera';

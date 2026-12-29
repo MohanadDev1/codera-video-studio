@@ -1,0 +1,430 @@
+{
+  "schemaVersion": "4.0",
+  "projects": {
+    "codera-antigravity-tools": [],
+    "codera-antigravity-v3": [
+      {
+        "relPath": "logos/antigravity-hero-logo.png",
+        "whitelisted": true,
+        "sha256": "44e2199f65e2d66fb8134de2f28da020420760f59de8bcb4557365136cb38b24",
+        "width": 180,
+        "height": 180,
+        "dhash": "004d0f9696336914",
+        "dhashFlip": "004d0f9696336914",
+        "dhashCrop88": "084d9e96b23369d4",
+        "dhashCrop": "4d8e9617332369d4"
+      },
+      {
+        "relPath": "logos/antigravity-home-logo.png",
+        "whitelisted": true,
+        "sha256": "44e2199f65e2d66fb8134de2f28da020420760f59de8bcb4557365136cb38b24",
+        "width": 180,
+        "height": 180,
+        "dhash": "004d0f9696336914",
+        "dhashFlip": "004d0f9696336914",
+        "dhashCrop88": "084d9e96b23369d4",
+        "dhashCrop": "4d8e9617332369d4"
+      },
+      {
+        "relPath": "logos/antigravity-ide-logo.png",
+        "whitelisted": true,
+        "sha256": "44e2199f65e2d66fb8134de2f28da020420760f59de8bcb4557365136cb38b24",
+        "width": 180,
+        "height": 180,
+        "dhash": "004d0f9696336914",
+        "dhashFlip": "004d0f9696336914",
+        "dhashCrop88": "084d9e96b23369d4",
+        "dhashCrop": "4d8e9617332369d4"
+      },
+      {
+        "relPath": "logos/coderabbit-hero-logo.png",
+        "whitelisted": true,
+        "sha256": "5d7519a5e048eeba852ec8f29de851ecda46bf04de0ede6fd8abf87b53f77107",
+        "width": 180,
+        "height": 180,
+        "dhash": "170f4f830f1d1b0f",
+        "dhashFlip": "070f0d1e0747270f",
+        "dhashCrop88": "0b4dcf830f0e1f23",
+        "dhashCrop": "4d8c07810f0e1e5b"
+      },
+      {
+        "relPath": "logos/coderabbit-home-logo.png",
+        "whitelisted": true,
+        "sha256": "5d7519a5e048eeba852ec8f29de851ecda46bf04de0ede6fd8abf87b53f77107",
+        "width": 180,
+        "height": 180,
+        "dhash": "170f4f830f1d1b0f",
+        "dhashFlip": "070f0d1e0747270f",
+        "dhashCrop88": "0b4dcf830f0e1f23",
+        "dhashCrop": "4d8c07810f0e1e5b"
+      },
+      {
+        "relPath": "logos/coderabbit-ide-logo.png",
+        "whitelisted": true,
+        "sha256": "5d7519a5e048eeba852ec8f29de851ecda46bf04de0ede6fd8abf87b53f77107",
+        "width": 180,
+        "height": 180,
+        "dhash": "170f4f830f1d1b0f",
+        "dhashFlip": "070f0d1e0747270f",
+        "dhashCrop88": "0b4dcf830f0e1f23",
+        "dhashCrop": "4d8c07810f0e1e5b"
+      },
+      {
+        "relPath": "logos/gsd-official-logo.png",
+        "whitelisted": true,
+        "sha256": "e46e8b2ba673651b2d350f46c1831e6c71da55a256a108e74dd7c43d1b17de6b",
+        "width": 280,
+        "height": 280,
+        "dhash": "23946b4f072b940b",
+        "dhashFlip": "09d6290d1f29d429",
+        "dhashCrop88": "49b4499ba76b9441",
+        "dhashCrop": "8824c99aa6493240"
+      },
+      {
+        "relPath": "logos/opengsd-home-logo.png",
+        "whitelisted": true,
+        "sha256": "e463d76ad99b49f192b23bd4c8399c7eb46118f43c9101535318ab13b7686a0c",
+        "width": 1024,
+        "height": 1024,
+        "dhash": "8268ccc4c4cc6982",
+        "dhashFlip": "8269ccc4c4cc6982",
+        "dhashCrop88": "28e8cc9696cce828",
+        "dhashCrop": "68cc8e96968ecc68"
+      },
+      {
+        "relPath": "logos/roocode-official-logo.png",
+        "whitelisted": true,
+        "sha256": "7bfbd39a6d4f0a4d21b11cda959348b12107bf22ece7b518b2179b10fcdcbfd1",
+        "width": 280,
+        "height": 280,
+        "dhash": "1ef9d9c2c2d9cc22",
+        "dhashFlip": "876064bc3c64ccb3",
+        "dhashCrop88": "39e999c2e2d99c26",
+        "dhashCrop": "fcc891a2a2b19cae"
+      },
+      {
+        "relPath": "screenshots/antigravity-hero.png",
+        "whitelisted": false,
+        "sha256": "17ffca05d3ee0af6d767fe0176a73d812d6d44d5a0ea8187430f8244237ef8a4",
+        "width": 1440,
+        "height": 900,
+        "dhash": "72787cf8363efcdc",
+        "dhashFlip": "b1e1c1e09383c0c4",
+        "dhashCrop88": "787cfcfcb6763fdc",
+        "dhashCrop": "f8fefcdca6677ffe"
+      },
+      {
+        "relPath": "screenshots/antigravity-ide.png",
+        "whitelisted": false,
+        "sha256": "6a13f5c83838af0a43c917e34b657b21d89af0bcc5d8fee7ac2db598b3343c44",
+        "width": 1440,
+        "height": 900,
+        "dhash": "727878741bfce4f0",
+        "dhashFlip": "b1e1e1d12380d0f0",
+        "dhashCrop88": "7c7878743bffaab2",
+        "dhashCrop": "f8f878f639fd7ee3"
+      },
+      {
+        "relPath": "screenshots/coderabbit-hero.png",
+        "whitelisted": false,
+        "sha256": "3139151c66ef87baf7c2ee6381b117c3e7478a2ce7ff7836fc32c22575316d1d",
+        "width": 1440,
+        "height": 900,
+        "dhash": "55c57b33a46aacac",
+        "dhashFlip": "555c2123daa0caca",
+        "dhashCrop88": "d4857b3b24da2c2c",
+        "dhashCrop": "11ce793966d92d2e"
+      },
+      {
+        "relPath": "screenshots/coderabbit-ide.png",
+        "whitelisted": false,
+        "sha256": "73674b17c239386c892263087880013c9fa8d8b89351961cb2339bca33ee8b45",
+        "width": 1440,
+        "height": 900,
+        "dhash": "554d535229175f19",
+        "dhashFlip": "554c35b149070567",
+        "dhashCrop88": "d42553526d175d59",
+        "dhashCrop": "0b045b5be4b297dc"
+      },
+      {
+        "relPath": "screenshots/gsd-core-repo.png",
+        "whitelisted": false,
+        "sha256": "11b63cb0632d50ed035ec80d00e5f8036f6bcbbdf5117e6cc715477ff8aa5d8e",
+        "width": 1440,
+        "height": 900,
+        "dhash": "b44373594b4bcb4b",
+        "dhashFlip": "d02c31652d2d2c2d",
+        "dhashCrop88": "86c3f3d989c9899b",
+        "dhashCrop": "94cbd29d8d8d8d89"
+      },
+      {
+        "relPath": "screenshots/opengsd-home.png",
+        "whitelisted": false,
+        "sha256": "07991acff15cc4ce9b0ea0d52a0b184d208dd0eb75dae602859f76df5894f668",
+        "width": 1440,
+        "height": 900,
+        "dhash": "4130f37373f3cc75",
+        "dhashFlip": "7d73303031308411",
+        "dhashCrop88": "4070f1f151f2fc06",
+        "dhashCrop": "62e0e17198f3f00e"
+      },
+      {
+        "relPath": "screenshots/ralph-repo.png",
+        "whitelisted": false,
+        "sha256": "ef3ea968377ade3a17e3c1e30595548280a1fc61ef0a8ec45853b0f576dee88f",
+        "width": 1440,
+        "height": 2800,
+        "dhash": "724b7d7e6c767070",
+        "dhashFlip": "b12d018109010101",
+        "dhashCrop88": "d34d7d766c767470",
+        "dhashCrop": "8ddddef6ece2f6f0"
+      },
+      {
+        "relPath": "screenshots/roocode-docs.png",
+        "whitelisted": false,
+        "sha256": "5350d62a4fd8e71c38cf188c1f4f076df2bcdb35c02be704f679ff2409890215",
+        "width": 1440,
+        "height": 2033,
+        "dhash": "9c961e1e161e1363",
+        "dhashFlip": "4606060616022239",
+        "dhashCrop88": "9b0f3e3b273e31ab",
+        "dhashCrop": "3b2b383f2b273011"
+      },
+      {
+        "relPath": "screenshots/roocode-repo.png",
+        "whitelisted": false,
+        "sha256": "4dbccafa7fd9919446986070d7c739c679484f78caa223c0dba6f1ee853de76c",
+        "width": 1440,
+        "height": 900,
+        "dhash": "94cd6353db5b4b5b",
+        "dhashFlip": "d64c393524242524",
+        "dhashCrop88": "96c9e3d1999b9989",
+        "dhashCrop": "cec9e39199999999"
+      }
+    ],
+    "codera-github-story": [
+      {
+        "relPath": "logos/msft-github-2018-news-logo.png",
+        "whitelisted": true,
+        "sha256": "37ca4df8302779455b9efff8ab04f8744ca608584ae742e05453db1d3e78a34b",
+        "width": 300,
+        "height": 300,
+        "dhash": "aeaeaeaea6a6a6a6",
+        "dhashFlip": "8a8a8a8a9a9a9a9a",
+        "dhashCrop88": "4d2c2c2c2c2c2c2c",
+        "dhashCrop": "4d4d4d0c2c2c2c2c"
+      },
+      {
+        "relPath": "plates/01-acquisition.jpg",
+        "whitelisted": false,
+        "sha256": "bdbc4565e71f0447fe893b97d75ed4314bdc428cfd303f9d7ce8eab9437671fa",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "79c9818c8d0f0d60",
+        "dhashFlip": "616c7ece4e0f4ff9",
+        "dhashCrop88": "18c9b18c0c8d8d69",
+        "dhashCrop": "8845380c0e0e0f4c"
+      },
+      {
+        "relPath": "plates/02-sf2007.jpg",
+        "whitelisted": false,
+        "sha256": "24c023330063996135c92784a5952eb4c044701c5f17832e9815c297360bfbca",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "006107073f514b2f",
+        "dhashFlip": "8e79071f01712d09",
+        "dhashCrop88": "c0610f875f71594f",
+        "dhashCrop": "c0630f835ef0d0d9"
+      },
+      {
+        "relPath": "plates/03-meeting.jpg",
+        "whitelisted": false,
+        "sha256": "af2dcc7089ef92fec3b51902c6715b2329f58ec5d47286671ea8aac3b971f37a",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "1352ca8e270f0f84",
+        "dhashFlip": "32b48c8e1b0f0fde",
+        "dhashCrop88": "b192ca0f258e4d0f",
+        "dhashCrop": "b39b8f0f65b74d0f"
+      },
+      {
+        "relPath": "plates/04-eureka.jpg",
+        "whitelisted": false,
+        "sha256": "e02aa780e1114e186afdc7fab3d54b6cccf42d62d91c0249a6f1dd70dce534ff",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "0848cc968fb28e0d",
+        "dhashFlip": "eded4c960eb28e4f",
+        "dhashCrop88": "8dc8da328f2b1f0e",
+        "dhashCrop": "8dc8ba330f0d3b0f"
+      },
+      {
+        "relPath": "plates/05-weekend-trio.jpg",
+        "whitelisted": false,
+        "sha256": "67bdc47f18bb5f3b527554d59d5cbf671928673c3aa7cd0fa17d0d1ad46d9d39",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "b1f9d02b050d8e2d",
+        "dhashFlip": "6060f42b4b4b8e4b",
+        "dhashCrop88": "b9f8b929064c1f0e",
+        "dhashCrop": "b8b0a96d46463f0f"
+      },
+      {
+        "relPath": "plates/06-global-earth.jpg",
+        "whitelisted": false,
+        "sha256": "aee441b44350abc2ce4824436115c539cc0305f77d1c0bb8ff262fd8686d7aa8",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "00701e03691c8523",
+        "dhashFlip": "fff1873f69c75e39",
+        "dhashCrop88": "00781e03693c0441",
+        "dhashCrop": "403c0f41cc1c2684"
+      },
+      {
+        "relPath": "plates/07-reflection.jpg",
+        "whitelisted": false,
+        "sha256": "99dd16a46505a53ed658a5565d6d8339fa0307228629ef05e8e07737a9807bac",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "00e1c399830383f9",
+        "dhashFlip": "ff783c663e3a3e40",
+        "dhashCrop88": "c0e4db9983230391",
+        "dhashCrop": "c0c4999a0b290003"
+      },
+      {
+        "relPath": "screenshots/github-launch-2008-blog.png",
+        "whitelisted": false,
+        "sha256": "ddfdadb89e01e3e06692eeeb645d82b2049e12a1babe837b3c2a334833e12f65",
+        "width": 1440,
+        "height": 900,
+        "dhash": "532c318600c1c0c0",
+        "dhashFlip": "354b338c003c0c1c",
+        "dhashCrop88": "4364718e80b1c888",
+        "dhashCrop": "4864688380308088"
+      },
+      {
+        "relPath": "screenshots/github-modern.png",
+        "whitelisted": false,
+        "sha256": "ba83333b31f59c2fe651146cd747c70cbe7123a2b64ccf9fa470ee328420334a",
+        "width": 1440,
+        "height": 900,
+        "dhash": "0b70707133080000",
+        "dhashFlip": "0970707033880000",
+        "dhashCrop88": "6870f07133080000",
+        "dhashCrop": "69f0b071310c0000"
+      },
+      {
+        "relPath": "screenshots/microsoft-home.png",
+        "whitelisted": false,
+        "sha256": "7136d858266371804d86f2fd5b7a50c877d52bab56d8611bcf6d576ec0eb0084",
+        "width": 1440,
+        "height": 900,
+        "dhash": "16cd35330d72f292",
+        "dhashFlip": "164c53334fb1b0b6",
+        "dhashCrop88": "9cd4373b057af2b3",
+        "dhashCrop": "9ca425294560e9b3"
+      },
+      {
+        "relPath": "screenshots/msft-github-2018-news.png",
+        "whitelisted": false,
+        "sha256": "c02134e6093546cfa2be593bf869f5662b0d091ddbe31bb97a4a404f0d80afb4",
+        "width": 1440,
+        "height": 900,
+        "dhash": "8098606460607868",
+        "dhashFlip": "6e66795919796069",
+        "dhashCrop88": "8898606060607868",
+        "dhashCrop": "4850c0c0c0c0c8c0"
+      }
+    ],
+    "codera-stories-trailer": [
+      {
+        "relPath": "plates/01-mystery-device.jpg",
+        "whitelisted": false,
+        "sha256": "6d21c1d9a59d5b97cdfd5215becc84a3a959e58e9e0b254c0cdab85f24e382d9",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "ce8e8c0f0f0e0cc6",
+        "dhashFlip": "0c8cce0f0e8fcf9c",
+        "dhashCrop88": "8f8e0d0f0f0f1ec7",
+        "dhashCrop": "8f0e0e0f0f0f0f1c"
+      },
+      {
+        "relPath": "plates/02-viking-king.jpg",
+        "whitelisted": false,
+        "sha256": "1faad8353ea945f2543b21ebfb2bbc1e0a8b9cfc7b7b9a41e2afb4455b0a335c",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "3e3f1765f56c4969",
+        "dhashFlip": "8303175950c96d69",
+        "dhashCrop88": "3d3f27e4b448cc49",
+        "dhashCrop": "733726d2b2cadeac"
+      },
+      {
+        "relPath": "plates/03-chrome-dino.jpg",
+        "whitelisted": false,
+        "sha256": "6024ccdc6f9a3eb1186d5da9798de200e7c3d7110f0edb6bd4c0374a6f49711a",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "173633e163311801",
+        "dhashFlip": "179333783973e77b",
+        "dhashCrop88": "373663f143621902",
+        "dhashCrop": "3233c374cba2300e"
+      },
+      {
+        "relPath": "plates/04-spacecraft.jpg",
+        "whitelisted": false,
+        "sha256": "428dcb834fc020737038b1a38f892c48c3b72149e59df9685d81898670124ff3",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "0816e6645e1e1f07",
+        "dhashFlip": "ed9798d98587071f",
+        "dhashCrop88": "0896e656161a1f17",
+        "dhashCrop": "10b2c6d6169f1e1f"
+      },
+      {
+        "relPath": "plates/05-vintage-computers.jpg",
+        "whitelisted": false,
+        "sha256": "07460b81a22fe6fa17522d9f35089d59b9b4115b8a836a81d899af4f896d777e",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "024dce985f5c171e",
+        "dhashFlip": "be4d8ce605451787",
+        "dhashCrop88": "0f0ece189fcc1317",
+        "dhashCrop": "8e8e9418978e9e13"
+      },
+      {
+        "relPath": "plates/06-system-collapse.jpg",
+        "whitelisted": false,
+        "sha256": "1a6e8b7652e10cf45f3dca98b2ef41f78dec3ea8dca33e5648fe241b87017ccf",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "4c4733133313032d",
+        "dhashFlip": "cd1d333333373f4b",
+        "dhashCrop88": "4643333323331325",
+        "dhashCrop": "c63333a323213121"
+      },
+      {
+        "relPath": "plates/07-global-earth.jpg",
+        "whitelisted": false,
+        "sha256": "aee441b44350abc2ce4824436115c539cc0305f77d1c0bb8ff262fd8686d7aa8",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "00701e03691c8523",
+        "dhashFlip": "fff1873f69c75e39",
+        "dhashCrop88": "00781e03693c0441",
+        "dhashCrop": "403c0f41cc1c2684"
+      },
+      {
+        "relPath": "plates/08-empire-skyline.jpg",
+        "whitelisted": false,
+        "sha256": "bdbc4565e71f0447fe893b97d75ed4314bdc428cfd303f9d7ce8eab9437671fa",
+        "width": 1080,
+        "height": 1920,
+        "dhash": "79c9818c8d0f0d60",
+        "dhashFlip": "616c7ece4e0f4ff9",
+        "dhashCrop88": "18c9b18c0c8d8d69",
+        "dhashCrop": "8845380c0e0e0f4c"
+      }
+    ]
+  }
+}

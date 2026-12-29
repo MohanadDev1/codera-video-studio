@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "3.1",
+  "schemaVersion": "4.0",
   "studio": {
     "name": "CODERA Studio",
     "nameAr": "استوديو كوديرا",
@@ -7,7 +7,7 @@
     "brandNameAr": "كوديرا",
     "subtitle": "SOFTWARE ENGINEERING TEAM",
     "slugPrefix": "codera",
-    "taglineAr": "هندسة البرمجيات والذكاء الاصطناعي بأسلوب قصصي سينمائي ثلاثي الأبعاد",
+    "taglineAr": "موشن جرافيكس ذكي وسرد بصري سينمائي مبني على النص",
     "closingCtaAr": "",
     "language": "ar",
     "direction": "rtl",
@@ -91,9 +91,24 @@
     ]
   },
   "creativeDirection": {
-    "preset": "cinematic-3d-storytelling",
-    "cinematic3dStorytelling": true,
-    "characterContinuity": true,
+    "preset": "script-driven-motion-graphics",
+    "scriptDrivenArtDirection": true,
+    "contentAdaptiveModes": [
+      "historical-tech",
+      "programming-explainer",
+      "ai-tool-tutorial",
+      "intro-promo",
+      "tech-concept"
+    ],
+    "cartoonCharactersAllowed": false,
+    "requirePersonalReferenceImages": false,
+    "strictAssetDeduplication": true,
+    "assetRegistryPath": "remotion/.visual-asset-registry.json",
+    "visualBeatIntervalSec": {
+      "min": 2,
+      "max": 4
+    },
+    "hookWithinFirstTwoSec": true,
     "strictZeroGeneratedText": true,
     "onlySubtitlesAllowed": true,
     "authenticWebDemonstrations": true,
@@ -102,11 +117,11 @@
     "preventRepetitiveDesigns": true,
     "styleMix": {
       "mixedMediaEditorialCollage": 0.15,
-      "cinematicMotionGraphics": 0.2,
-      "threeDMotionDesign": 0.4,
-      "premiumUiUxMotion": 0.2,
+      "cinematicMotionGraphics": 0.35,
+      "threeDMotionDesign": 0.25,
+      "premiumUiUxMotion": 0.15,
       "kineticTypography": 0.0,
-      "technicalExplainerAnimation": 0.05
+      "technicalExplainerAnimation": 0.1
     }
   },
   "publishing": {

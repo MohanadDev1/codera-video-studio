@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /**
- * CODERA Studio v3.0 — New Visual-First Technical Video Project Scaffolder
+ * CODERA Studio v4.0 — Intelligent Script-Driven Motion Graphics Project Scaffolder
  *
  * Scaffolds a clean zero-generated-text composition with:
  *  - Authentic website/app asset folders (`screenshots/`, `logos/`)
  *  - Minimal professional Cairo subtitles (`CoderaCaptions`)
  *  - Pure animated original CODERA logo closing (`SnappyStingOutro mode="logo-only"`)
- *  - Anti-repetition storyboard checklist
+ *  - v4.0 script analyzer (`tools/scripts/analyze_script.py`) & asset deduplication (`tools/scripts/asset_registry.py`) workflow
  *
  * Usage:
  *   node scripts/new-project.mjs <slug> --title="<وصف الفكرة للمشروع فقط>"
@@ -54,18 +54,21 @@ fs.writeFileSync(
   `# Storyboard — ${titleAr} (\`${slug}\`)
 
 - **Brand:** CODERA (untouched original logo, official turquoise/silver palette, authentic third-party UI colors preserved)
-- **Creative Direction:** Realistic Hybrid Motion Design + Authentic Website/App Demonstrations
+- **Creative Direction (v4.0):** Intelligent Script-Driven Motion Graphics & Cinematic Storytelling (Content-Adaptive)
 - **Strict Text Rule:** ZERO generated on-screen text (no headlines, no text cards, no floating words, no CTA text). Only minimal white Cairo Medium/SemiBold (38–44px) synced voiceover subtitles + authentic text inside real screenshots/logos/code.
+- **No Cartoon Characters:** Zero cartoon characters, mascots, avatars, virtual presenters, or branded human characters.
 - **Format:** 1080×1920 (9:16), 60fps, H.264 + AAC, no background music unless explicitly requested
 - **Closing:** Professional animation of the untouched original CODERA logo (\`SnappyStingOutro mode="logo-only"\`)
 
-## Anti-Repetition Check (Compare vs Previous Projects)
-- Unique opening sequence (do NOT reuse previous video openings or generic floating cards):
-- Mentioned websites/tools & authentic assets captured via \`tools/scripts/capture_web_asset.py\`:
+## Automated v4.0 Pre-Production & QC
+1. Run \`python3 tools/scripts/analyze_script.py --slug ${slug} --file <script.txt>\` to generate \`storyboard.json\` & \`storyboard.md\`.
+2. Capture authentic interfaces/logos via \`tools/scripts/capture_web_asset.py\`.
+3. Build scenes with genuine motion graphics (\`AnimatedMapTimeline\`, \`ExplodedTechAssembly\`, \`KineticDataFlow\`, \`MorphingGeometryStage\`, \`RealisticWebShowcase\`, \`AnimatedCodeBlock\`).
+4. Run \`npm --prefix remotion run assets:audit -- ${slug}\` and \`npm --prefix remotion run lint:policy -- ${slug} --strict-v4\` before exporting.
 
 ## Scene Plan
-1. **00:00–00:05 — Opening Visual Hook:** Original visual metaphor / 3D object / real interface motion (ZERO generated headlines)
-2. **00:05–00:25 — Authentic Interface Demonstrations:** Real captured screenshots + official logos + smooth zoom/scroll/cursor (\`RealisticWebShowcase\`)
+1. **00:00–00:02 — Animated Visual Hook:** Dynamic motion-graphics hook in the first 2 seconds (ZERO generated headlines)
+2. **00:02–00:25 — Content-Adaptive Visual Beats (every 2–4s):** Diverse motion graphics + authentic demonstrations, zero recycled plates
 3. **00:25–00:28 — Closing Logo Animation:** \`SnappyStingOutro mode="logo-only"\`
 `,
   'utf8'

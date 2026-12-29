@@ -54,3 +54,17 @@ export type {
 
 export { Cinematic3DStage, BrandCrest } from './Cinematic3DStage';
 export type { Cinematic3DStageProps, BrandCrestProps } from './Cinematic3DStage';
+
+export {
+  AnimatedMapTimeline,
+  ExplodedTechAssembly,
+  KineticDataFlow,
+  MorphingGeometryStage,
+} from './MotionGraphicsKit';
+export type {
+  MapWaypoint,
+  AnimatedMapTimelineProps,
+  ExplodedTechAssemblyProps,
+  KineticDataFlowProps,
+  MorphingGeometryStageProps,
+} from './MotionGraphicsKit';

@@ -1,20 +1,11 @@
 ---
-description: CODERA v3.0 realistic website/app demonstrations, anti-repetition creative direction, Yemeni Gemini TTS voiceover, 60fps cloud rendering, and QA standards.
+description: CODERA v4.0 script-driven motion graphics, content-adaptive art direction, perceptual asset deduplication, zero cartoon characters, Yemeni Voice #1, 60fps cloud rendering, and mandatory QC standards.
 ---
 
-# CODERA Video Production & QA Standards (v3.0)
+# CODERA Video Production & QA Standards (v4.0)
 
-1. **Default Export Specs:** `1080×1920` (9:16), `60 FPS`, high-quality `MP4` (`H.264 yuv420p bt709 +faststart`, `AAC 192k`), respecting Instagram Reels & YouTube Shorts safe zones.
-2. **Realistic Website & App Demonstrations:**
-   - Whenever narration mentions any website, app, platform, software, AI tool, or company, capture authentic screenshots & official logos via `tools/scripts/capture_web_asset.py` and animate them via `<RealisticWebShowcase />` (smooth zoom, scroll, cursor, subtle spotlight).
-   - Never fabricate UI, buttons, or screenshots; never expose private data/credentials. If capture is blocked, use original conceptual visuals and report the limitation.
-3. **Prevent Repetitive Designs:**
-   - Create an independent artistic concept and unique opening sequence for every video based on its narration. Compare new storyboards against previous projects in `remotion/src/projects/`.
-   - Avoid generic geometric boxes, repetitive cards, glowing circles, and slideshow layouts. Do not require reference videos or a `references/` folder.
-4. **Voiceover & Audio:**
-   - Default voiceover: natural everyday Yemeni Arabic (`tools/scripts/gemini_tts_yemeni.py` via `gemini-3.8-flash-tts`, reading `GEMINI_API_KEY` from env), mastered to `-14.5 LUFS` via `remotion/scripts/prepare-audio.mjs --clean --fps=60`.
-   - Layer official `coderaSfx` via `<FadedSfxTrack />` with RMS sidechain ducking. **Do NOT add background music unless explicitly requested.**
-5. **Mandatory Pre-Delivery QA:**
-   - `npm run typecheck` and `npm run lint:policy -- <slug>` inside `remotion/`
-   - Render safe-zone QA stills (`node scripts/fast-qa-stills.mjs <slug> ../previews/<slug> <frames> --safezones`) and visually inspect every scene
-   - Audit final MP4 via `ffprobe`
+1. **Script-Driven Content-Adaptive Art Direction:** Run `tools/scripts/analyze_script.py --slug <slug> --file <script.txt>` before building any video to generate a unique timestamped `storyboard.json` + `storyboard.md` tailored to the script (`historical-tech`, `programming-explainer`, `ai-tool-tutorial`, `intro-promo`, or `tech-concept`).
+2. **Strict Anti-Repetition & Deduplication:** Never reuse static images across scenes or recycle images from previous videos (including cropped/rotated/zoomed variants). Intentional reuse is allowed ONLY for official logos (`logos/`), CODERA branding (`brand/`), or explicit continuity. Enforce via `tools/scripts/asset_registry.py --audit <slug>`.
+3. **Genuine Motion Graphics & Zero Cartoon Characters:** Prioritize `<AnimatedMapTimeline />`, `<ExplodedTechAssembly />`, `<KineticDataFlow />`, `<MorphingGeometryStage />`, `<RealisticWebShowcase />`, `<AnimatedCodeBlock />`, `<ArchitectureDiagram />`, and `<ThreeGlassStage />` with a visual hook in the first 2 seconds and meaningful visual progression every 2–4 seconds. **NEVER** create, generate, rig, or animate cartoon characters, mascots, avatars, or virtual presenters.
+4. **Preserved Brand, Voice, Subtitles & Export Specs:** Untouched `codera-logo.jpg`, official turquoise/silver palette (zero purple), approved Voice #1 (`voice_5n0j9opd1v04`, `-14.5 LUFS`, no background music unless requested), minimal white `Cairo SemiBold 40px` bottom-center subtitles (zero other generated text), `1080×1920 @ 60fps` H.264 MP4, and `logo-only` outro.
+5. **Mandatory Pre-Export QC:** `npm run typecheck`, `npm run lint:policy -- <slug> --strict-v4`, `asset_registry.py --audit <slug>`, safe-zone QA stills inspection, `ffprobe` audit, and **never push videos to GitHub**.

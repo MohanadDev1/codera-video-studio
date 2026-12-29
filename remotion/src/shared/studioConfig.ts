@@ -73,6 +73,14 @@ export interface StudioConfig {
   };
   readonly creativeDirection: {
     readonly preset: string;
+    readonly intelligentScriptAnalysis?: boolean;
+    readonly contentAdaptiveArtDirection?: boolean;
+    readonly contentAdaptiveModes?: readonly string[];
+    readonly strictAssetDeduplication?: boolean;
+    readonly cartoonCharactersAllowed?: boolean;
+    readonly motionGraphicsPriority?: boolean;
+    readonly visualBeatIntervalSec?: { readonly min: number; readonly max: number };
+    readonly hookWithinFirstTwoSec?: boolean;
     readonly cinematic3dStorytelling?: boolean;
     readonly characterContinuity?: boolean;
     readonly backgroundMusicByDefault: boolean;
