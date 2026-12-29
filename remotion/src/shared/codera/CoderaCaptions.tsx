@@ -107,21 +107,31 @@ export const CoderaCaptions: React.FC<CoderaCaptionsProps> = ({
           unicodeBidi: 'plaintext',
         }}
       >
-        {activePhrase.words.map((w, idx) => {
-          const isTech = w.isTechTerm ?? ASCII_TECH_RE.test(w.text.trim());
-          return (
-            <React.Fragment key={`${activePhrase.id}-${idx}`}>
+        {(() => {
+          const runs: Array<{ text: string; isTech: boolean }> = [];
+          for (const w of activePhrase.words) {
+            const cleaned = w.text.trim().replace(/[.,!?،؛«»]/g, '');
+            const isTech = w.isTechTerm ?? (cleaned.length > 0 && ASCII_TECH_RE.test(cleaned));
+            const prev = runs[runs.length - 1];
+            if (prev && prev.isTech === isTech) {
+              prev.text = `${prev.text} ${w.text}`;
+            } else {
+              runs.push({ text: w.text, isTech });
+            }
+          }
+          return runs.map((run, idx) => (
+            <React.Fragment key={`${activePhrase.id}-r${idx}`}>
               {idx > 0 ? ' ' : ''}
-              {isTech ? (
+              {run.isTech ? (
                 <bdi dir="ltr" style={{ unicodeBidi: 'isolate' }}>
-                  {w.text}
+                  {run.text}
                 </bdi>
               ) : (
-                w.text
+                run.text
               )}
             </React.Fragment>
-          );
-        })}
+          ));
+        })()}
       </div>
     </div>
   );
