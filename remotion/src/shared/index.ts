@@ -167,6 +167,8 @@ export {
   DeviceMockup3D,
   ThreeGlassStage,
   RealisticWebShowcase,
+  Cinematic3DStage,
+  BrandCrest,
 } from './codera';
 export type {
   CoderaHookCardProps,
@@ -197,4 +199,6 @@ export type {
   CursorWaypoint,
   HighlightRect,
   RealisticWebShowcaseProps,
+  Cinematic3DStageProps,
+  BrandCrestProps,
 } from './codera';

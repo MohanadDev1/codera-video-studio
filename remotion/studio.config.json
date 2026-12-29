@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "3.0",
+  "schemaVersion": "3.1",
   "studio": {
     "name": "CODERA Studio",
     "nameAr": "استوديو كوديرا",
@@ -7,7 +7,7 @@
     "brandNameAr": "كوديرا",
     "subtitle": "SOFTWARE ENGINEERING TEAM",
     "slugPrefix": "codera",
-    "taglineAr": "هندسة البرمجيات والذكاء الاصطناعي بأسلوب بصري واقعي واحترافي",
+    "taglineAr": "هندسة البرمجيات والذكاء الاصطناعي بأسلوب قصصي سينمائي ثلاثي الأبعاد",
     "closingCtaAr": "",
     "language": "ar",
     "direction": "rtl",
@@ -67,7 +67,7 @@
     "dialect": "ar-YE",
     "defaultVoice": "voice_5n0j9opd1v04",
     "defaultVoiceName": "يمني تقني دافئ وطبيعي (CODERA Yemeni Tech Narrator)",
-    "defaultDeliveryStyle": "natural conversational Yemeni Arabic, warm, clear, friendly and confident",
+    "defaultDeliveryStyle": "natural conversational Yemeni Arabic, warm, cinematic storyteller, engaging, clear and confident",
     "style": "natural everyday Yemeni Arabic (بالبلدي باللهجة اليمنية) with fluent English technical pronunciation",
     "loudnessLufs": -14.5,
     "truePeakDbfs": -1.5
@@ -91,7 +91,9 @@
     ]
   },
   "creativeDirection": {
-    "preset": "realistic-hybrid-motion",
+    "preset": "cinematic-3d-storytelling",
+    "cinematic3dStorytelling": true,
+    "characterContinuity": true,
     "strictZeroGeneratedText": true,
     "onlySubtitlesAllowed": true,
     "authenticWebDemonstrations": true,
@@ -99,12 +101,12 @@
     "backgroundMusicByDefault": false,
     "preventRepetitiveDesigns": true,
     "styleMix": {
-      "mixedMediaEditorialCollage": 0.25,
+      "mixedMediaEditorialCollage": 0.15,
       "cinematicMotionGraphics": 0.2,
-      "threeDMotionDesign": 0.15,
-      "premiumUiUxMotion": 0.25,
+      "threeDMotionDesign": 0.4,
+      "premiumUiUxMotion": 0.2,
       "kineticTypography": 0.0,
-      "technicalExplainerAnimation": 0.15
+      "technicalExplainerAnimation": 0.05
     }
   },
   "publishing": {

@@ -73,6 +73,8 @@ export interface StudioConfig {
   };
   readonly creativeDirection: {
     readonly preset: string;
+    readonly cinematic3dStorytelling?: boolean;
+    readonly characterContinuity?: boolean;
     readonly backgroundMusicByDefault: boolean;
     readonly strictZeroGeneratedText?: boolean;
     readonly onlySubtitlesAllowed?: boolean;

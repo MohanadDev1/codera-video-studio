@@ -51,3 +51,6 @@ export type {
   HighlightRect,
   RealisticWebShowcaseProps,
 } from './RealisticWebShowcase';
+
+export { Cinematic3DStage, BrandCrest } from './Cinematic3DStage';
+export type { Cinematic3DStageProps, BrandCrestProps } from './Cinematic3DStage';
