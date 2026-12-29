@@ -73,7 +73,7 @@ export const STUDIO_DEFAULTS = {
     rightMargin: 64,
     bottomUiInset: 360,
     bottomSafeY: 1560,
-    captionY: 1370,
+    captionY: 1410,
   },
   typography: {
     arabicFont: CODERA_CONFIG.typography.fallbackArabic,
@@ -82,7 +82,7 @@ export const STUDIO_DEFAULTS = {
     hookTitleSize: 66,
     sectionTitleSize: 52,
     bodySize: 34,
-    captionSize: 44,
+    captionSize: 40,
     codeSize: 24,
   },
   spring: {
@@ -308,6 +308,8 @@ export const BRAND_THEME = {
       ibmPlexMedium: staticFile('fonts/IBMPlexSansArabic-Medium.ttf'),
       ibmPlexSemiBold: staticFile('fonts/IBMPlexSansArabic-SemiBold.ttf'),
       ibmPlexBold: staticFile('fonts/IBMPlexSansArabic-Bold.ttf'),
+      cairoMedium: staticFile('fonts/Cairo-Medium.ttf'),
+      cairoSemiBold: staticFile('fonts/Cairo-SemiBold.ttf'),
       cairoBold: staticFile('fonts/Cairo-Bold.ttf'),
       jetbrainsMono: staticFile('fonts/JetBrainsMono-Regular.ttf'),
     },

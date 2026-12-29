@@ -19,13 +19,13 @@ export interface SnappyStingOutroProps {
   logoScale?: number;
   /** Optional logo override (defaults to untouched original CODERA logo) */
   logoSrc?: string;
-  /** Closing call-to-action line (official default: `تابع كوديرا`) */
+  /** Optional legacy closing CTA line (omitted in default `logo-only` mode per zero-text rules) */
   ctaText?: string;
-  /** Optional short Arabic technical subtitle under CTA */
+  /** Optional legacy subtitle (omitted in default `logo-only` mode) */
   subText?: string;
-  /** Presentation mode */
-  mode?: 'codera-cta' | 'luminous-float' | 'overlay' | 'full';
-  /** Vertical center anchor in percent (default `46`) */
+  /** Presentation mode (`logo-only` is the permanent default — pure animated untouched CODERA logo, zero extra CTA text) */
+  mode?: 'logo-only' | 'codera-cta' | 'luminous-float' | 'overlay' | 'full';
+  /** Vertical center anchor in percent (default `48`) */
   anchorYPercent?: number;
   /** Optional custom closing SFX */
   soundSrc?: string;
@@ -36,16 +36,17 @@ export interface SnappyStingOutroProps {
 
 /**
  * CODERA Official Brand Outro
- * Features the original unmodified CODERA logo, subtle precision technical rings
- * in official turquoise/silver palette, and the mandatory Arabic closing CTA: "تابع كوديرا".
+ * Features a professional cinematic animation of the untouched original CODERA logo
+ * with precision metallic-turquoise orbital rings. Default mode (`logo-only`) adds
+ * zero generated CTA text to comply strictly with CODERA zero-on-screen-text rules.
  */
 export const SnappyStingOutro: React.FC<SnappyStingOutroProps> = ({
   logoScale = 1,
   logoSrc = BRAND_THEME.assets.logoPath,
-  ctaText = CODERA_CONFIG.studio.closingCtaAr,
-  subText = 'هندسة البرمجيات · البرمجة · الذكاء الاصطناعي',
-  mode = 'codera-cta',
-  anchorYPercent = 45,
+  ctaText,
+  subText,
+  mode = 'logo-only',
+  anchorYPercent = 48,
   soundSrc,
   soundVolume = 0.28,
   muteSound = false,
@@ -228,57 +229,61 @@ export const SnappyStingOutro: React.FC<SnappyStingOutroProps> = ({
         </div>
       </div>
 
-      {/* Mandatory Arabic Closing CTA: تابع كوديرا */}
-      <div
-        style={{
-          marginTop: 42,
-          transform: `translateY(${ctaTranslateY.toFixed(2)}px)`,
-          opacity: ctaPop,
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          gap: 16,
-        }}
-      >
+      {/* Optional legacy CTA block (disabled in default `logo-only` mode per zero-text rules) */}
+      {mode !== 'logo-only' && (ctaText || subText) && (
         <div
           style={{
-            padding: '18px 54px',
-            borderRadius: 18,
-            background: `linear-gradient(135deg, ${CODERA_COLORS.primaryTurquoise} 0%, ${CODERA_COLORS.darkTurquoise} 100%)`,
-            border: `1.5px solid ${hexToRgba(CODERA_COLORS.brightTurquoise, 0.75)}`,
-            boxShadow: `0 14px 36px ${hexToRgba('#011218', 0.55)}`,
+            marginTop: 42,
+            transform: `translateY(${ctaTranslateY.toFixed(2)}px)`,
+            opacity: ctaPop,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            gap: 16,
           }}
         >
-          <span
-            style={{
-              fontFamily: STUDIO_DEFAULTS.typography.displayFont,
-              fontSize: 52,
-              fontWeight: 800,
-              color: CODERA_COLORS.offWhite,
-              letterSpacing: '0.01em',
-              display: 'block',
-              lineHeight: 1.2,
-            }}
-          >
-            {ctaText}
-          </span>
-        </div>
+          {ctaText && (
+            <div
+              style={{
+                padding: '18px 54px',
+                borderRadius: 18,
+                background: `linear-gradient(135deg, ${CODERA_COLORS.primaryTurquoise} 0%, ${CODERA_COLORS.darkTurquoise} 100%)`,
+                border: `1.5px solid ${hexToRgba(CODERA_COLORS.brightTurquoise, 0.75)}`,
+                boxShadow: `0 14px 36px ${hexToRgba('#011218', 0.55)}`,
+              }}
+            >
+              <span
+                style={{
+                  fontFamily: STUDIO_DEFAULTS.typography.displayFont,
+                  fontSize: 52,
+                  fontWeight: 800,
+                  color: CODERA_COLORS.offWhite,
+                  letterSpacing: '0.01em',
+                  display: 'block',
+                  lineHeight: 1.2,
+                }}
+              >
+                {ctaText}
+              </span>
+            </div>
+          )}
 
-        {subText && (
-          <div
-            style={{
-              fontFamily: STUDIO_DEFAULTS.typography.arabicFont,
-              fontSize: 26,
-              fontWeight: 500,
-              color: CODERA_COLORS.lightSilver,
-              opacity: 0.9,
-              textAlign: 'center',
-            }}
-          >
-            {subText}
-          </div>
-        )}
-      </div>
+          {subText && (
+            <div
+              style={{
+                fontFamily: STUDIO_DEFAULTS.typography.arabicFont,
+                fontSize: 26,
+                fontWeight: 500,
+                color: CODERA_COLORS.lightSilver,
+                opacity: 0.9,
+                textAlign: 'center',
+              }}
+            >
+              {subText}
+            </div>
+          )}
+        </div>
+      )}
     </div>
   );
 

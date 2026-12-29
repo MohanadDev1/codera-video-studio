@@ -14,7 +14,9 @@
     "lint:policy": "node scripts/lint-policy.mjs",
     "publish:pack": "node scripts/publish-pack.mjs",
     "typecheck": "node scripts/run-tool.mjs tsc --noEmit",
-    "audio:prep": "node scripts/prepare-audio.mjs"
+    "audio:prep": "node scripts/prepare-audio.mjs",
+    "capture:web": "python3 ../tools/scripts/capture_web_asset.py",
+    "tts:yemeni": "python3 ../tools/scripts/gemini_tts_yemeni.py"
   },
   "dependencies": {
     "@react-three/fiber": "^8.17.10",

@@ -33,7 +33,7 @@ export const TopCornerSignature: React.FC<TopCornerSignatureProps> = ({
   logoHeight = CODERA_CONFIG.brand.watermarkHeight,
   watermarkOpacity = CODERA_CONFIG.brand.watermarkOpacity,
   showProgressThread = CODERA_CONFIG.brand.showProgressBar,
-  showLabel = true,
+  showLabel = false,
   logoSide = CODERA_CONFIG.brand.watermarkPosition === 'top-left' ? 'left' : 'right',
   logoSrc = BRAND_THEME.assets.logoPath,
   enabled = CODERA_CONFIG.brand.showWatermark,

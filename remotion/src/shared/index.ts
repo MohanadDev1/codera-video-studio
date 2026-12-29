@@ -166,6 +166,7 @@ export {
   HandDrawnAnnotation,
   DeviceMockup3D,
   ThreeGlassStage,
+  RealisticWebShowcase,
 } from './codera';
 export type {
   CoderaHookCardProps,
@@ -193,4 +194,7 @@ export type {
   HandDrawnAnnotationProps,
   DeviceMockup3DProps,
   ThreeGlassStageProps,
+  CursorWaypoint,
+  HighlightRect,
+  RealisticWebShowcaseProps,
 } from './codera';

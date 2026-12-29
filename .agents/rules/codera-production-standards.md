@@ -1,17 +1,20 @@
 ---
-description: CODERA default 9:16 video specs, intelligent engine selection (Remotion, HyperFrames, Video-use, FFmpeg), and mandatory QA checks.
+description: CODERA v3.0 realistic website/app demonstrations, anti-repetition creative direction, Yemeni Gemini TTS voiceover, 60fps cloud rendering, and QA standards.
 ---
 
-# CODERA Video Production & QA Standards
+# CODERA Video Production & QA Standards (v3.0)
 
-1. **Default Output Specs:** `1080×1920` (9:16), `60fps`, `MP4`, `H.264 (yuv420p, +faststart)`, `AAC 192k`, `30–60s` target duration, Instagram Reels / TikTok / YouTube Shorts safe zones.
-2. **Default Creative Preset (`hybrid-motion-design`):** Dynamically mix Mixed-Media Editorial Collage (30%), Cinematic Motion Graphics (20%), 3D Motion Design via Three.js/GLSL (15%), Premium UI/UX 3D Device Mockups & Exploded Views (15%), Kinetic Typography (10%), and Technical Explainers (10%). Alternate dark/light themes; **do not add background music unless explicitly requested**.
-3. **Engine Selection Matrix:**
-   - **Remotion (`remotion/`) + Three.js (`@remotion/three`) + GLSL:** Multi-scene Hybrid Motion Design, 3D glass/metallic objects, editorial collage (`EditorialCollageStage`, `TornPaperCutout`, `HandDrawnAnnotation`), 3D device mockups (`DeviceMockup3D`), animated code/terminal/architecture, Arabic captions, covers.
-   - **HyperFrames (`hyperframes/`):** Rapid HTML/CSS/JS kinetic typography, interactive web-native motion clips, editorial visual storytelling.
-   - **Video-use + Local Whisper + `rembg` (`tools/video-use/`, `tools/scripts/`):** Raw footage editing, silence/filler removal, repeated/bad take pruning, audio cleanup, local offline transcription, photographic cutouts (`prep_cutout.py`) — zero paid APIs without explicit permission.
-   - **FFmpeg / FFprobe:** Audio normalization (`-14.5 LUFS`), trimming, muxing, safe-zone QA overlays, and output codec auditing.
-3. **Mandatory Pre-Delivery QA:**
-   - `npm.cmd run typecheck` and `npm.cmd run lint:policy -- <slug>` inside `remotion/`
-   - Render safe-zone QA stills (`npm.cmd run qa:stills -- <slug> ../previews/<slug> <frames> --safezones`) and visually inspect them with `read_file`
-   - Verify final MP4 streams, resolution, FPS, duration, and audio via `ffprobe`
+1. **Default Export Specs:** `1080×1920` (9:16), `60 FPS`, high-quality `MP4` (`H.264 yuv420p bt709 +faststart`, `AAC 192k`), respecting Instagram Reels & YouTube Shorts safe zones.
+2. **Realistic Website & App Demonstrations:**
+   - Whenever narration mentions any website, app, platform, software, AI tool, or company, capture authentic screenshots & official logos via `tools/scripts/capture_web_asset.py` and animate them via `<RealisticWebShowcase />` (smooth zoom, scroll, cursor, subtle spotlight).
+   - Never fabricate UI, buttons, or screenshots; never expose private data/credentials. If capture is blocked, use original conceptual visuals and report the limitation.
+3. **Prevent Repetitive Designs:**
+   - Create an independent artistic concept and unique opening sequence for every video based on its narration. Compare new storyboards against previous projects in `remotion/src/projects/`.
+   - Avoid generic geometric boxes, repetitive cards, glowing circles, and slideshow layouts. Do not require reference videos or a `references/` folder.
+4. **Voiceover & Audio:**
+   - Default voiceover: natural everyday Yemeni Arabic (`tools/scripts/gemini_tts_yemeni.py` via `gemini-3.8-flash-tts`, reading `GEMINI_API_KEY` from env), mastered to `-14.5 LUFS` via `remotion/scripts/prepare-audio.mjs --clean --fps=60`.
+   - Layer official `coderaSfx` via `<FadedSfxTrack />` with RMS sidechain ducking. **Do NOT add background music unless explicitly requested.**
+5. **Mandatory Pre-Delivery QA:**
+   - `npm run typecheck` and `npm run lint:policy -- <slug>` inside `remotion/`
+   - Render safe-zone QA stills (`node scripts/fast-qa-stills.mjs <slug> ../previews/<slug> <frames> --safezones`) and visually inspect every scene
+   - Audit final MP4 via `ffprobe`

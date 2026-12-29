@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2.0",
+  "schemaVersion": "3.0",
   "studio": {
     "name": "CODERA Studio",
     "nameAr": "استوديو كوديرا",
@@ -7,8 +7,8 @@
     "brandNameAr": "كوديرا",
     "subtitle": "SOFTWARE ENGINEERING TEAM",
     "slugPrefix": "codera",
-    "taglineAr": "هندسة البرمجيات والذكاء الاصطناعي بأسلوب بصري احترافي",
-    "closingCtaAr": "تابع كوديرا",
+    "taglineAr": "هندسة البرمجيات والذكاء الاصطناعي بأسلوب بصري واقعي واحترافي",
+    "closingCtaAr": "",
     "language": "ar",
     "direction": "rtl",
     "contentType": "technical-engineering"
@@ -22,7 +22,7 @@
     "watermarkOpacity": 0.88,
     "showProgressBar": true,
     "outroEnabled": true,
-    "outroMode": "codera-cta",
+    "outroMode": "logo-only",
     "outroDurationSec": 3.0,
     "colors": {
       "primaryTurquoise": "#06A3AC",
@@ -47,6 +47,28 @@
     "fallbackArabic": "'IBM Plex Sans Arabic', 'Cairo', 'Segoe UI', 'Tahoma', sans-serif",
     "fallbackMono": "'JetBrains Mono', 'Cascadia Code', 'Consolas', monospace"
   },
+  "subtitles": {
+    "position": "bottom-center",
+    "font": "Cairo",
+    "weight": 600,
+    "allowedWeights": [500, 600],
+    "fontSizePx": 40,
+    "minFontSizePx": 38,
+    "maxFontSizePx": 44,
+    "color": "#FFFFFF",
+    "maxLines": 2,
+    "backgroundBox": false,
+    "bouncingWords": false,
+    "textShadow": true
+  },
+  "voiceover": {
+    "provider": "gemini-tts",
+    "model": "gemini-3.8-flash-tts",
+    "dialect": "ar-YE",
+    "style": "natural everyday Yemeni Arabic (بالبلدي باللهجة اليمنية) with fluent English technical pronunciation",
+    "loudnessLufs": -14.5,
+    "truePeakDbfs": -1.5
+  },
   "video": {
     "aspectRatio": "9:16",
     "width": 1080,
@@ -57,7 +79,7 @@
     "audioCodec": "aac",
     "targetDurationSec": {
       "min": 30,
-      "max": 60
+      "max": 90
     },
     "platforms": [
       "Instagram Reels",
@@ -66,15 +88,20 @@
     ]
   },
   "creativeDirection": {
-    "preset": "hybrid-motion-design",
+    "preset": "realistic-hybrid-motion",
+    "strictZeroGeneratedText": true,
+    "onlySubtitlesAllowed": true,
+    "authenticWebDemonstrations": true,
+    "requireReferencesFolder": false,
     "backgroundMusicByDefault": false,
+    "preventRepetitiveDesigns": true,
     "styleMix": {
-      "mixedMediaEditorialCollage": 0.3,
+      "mixedMediaEditorialCollage": 0.25,
       "cinematicMotionGraphics": 0.2,
       "threeDMotionDesign": 0.15,
-      "premiumUiUxMotion": 0.15,
-      "kineticTypography": 0.1,
-      "technicalExplainerAnimation": 0.1
+      "premiumUiUxMotion": 0.25,
+      "kineticTypography": 0.0,
+      "technicalExplainerAnimation": 0.15
     }
   },
   "publishing": {

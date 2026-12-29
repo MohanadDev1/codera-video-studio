@@ -44,3 +44,10 @@ export type { DeviceMockup3DProps } from './DeviceMockup3D';
 
 export { ThreeGlassStage } from './ThreeGlassStage';
 export type { ThreeGlassStageProps } from './ThreeGlassStage';
+
+export { RealisticWebShowcase } from './RealisticWebShowcase';
+export type {
+  CursorWaypoint,
+  HighlightRect,
+  RealisticWebShowcaseProps,
+} from './RealisticWebShowcase';

@@ -37,7 +37,7 @@ export interface StudioConfig {
     readonly watermarkOpacity: number;
     readonly showProgressBar: boolean;
     readonly outroEnabled: boolean;
-    readonly outroMode: 'codera-cta' | 'luminous-float' | 'full';
+    readonly outroMode: 'logo-only' | 'codera-cta' | 'luminous-float' | 'full';
     readonly outroDurationSec: number;
     readonly colors: CoderaColorPalette;
     readonly forbiddenColors: readonly string[];
@@ -61,8 +61,13 @@ export interface StudioConfig {
     readonly platforms: readonly string[];
   };
   readonly creativeDirection: {
-    readonly preset: 'hybrid-motion-design';
+    readonly preset: string;
     readonly backgroundMusicByDefault: boolean;
+    readonly strictZeroGeneratedText?: boolean;
+    readonly onlySubtitlesAllowed?: boolean;
+    readonly authenticWebDemonstrations?: boolean;
+    readonly requireReferencesFolder?: boolean;
+    readonly preventRepetitiveDesigns?: boolean;
     readonly styleMix: {
       readonly mixedMediaEditorialCollage: number;
       readonly cinematicMotionGraphics: number;

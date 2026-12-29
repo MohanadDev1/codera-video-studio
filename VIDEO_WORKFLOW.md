@@ -1,43 +1,24 @@
-# CODERA Studio — Intelligent Video Production Workflow (`VIDEO_WORKFLOW.md`)
+# CODERA Studio — Automated Visual-First Production Workflow (`VIDEO_WORKFLOW.md`)
 
-An automated, multi-engine pipeline that turns any technical input into a verified, broadcast-ready CODERA video (`1080×1920`, `9:16`, `30 FPS`, `H.264 + AAC`).
-
----
-
-## Accepted Inputs
-
-Drop source assets into `media/inbox/`, `media/footage/`, or `media/audio/`:
-1. **Written Arabic/English script**
-2. **Technical topic or concept** (e.g., REST API, Docker, Redis, RAG, SQL indexing)
-3. **Recorded voiceover** (`.wav`, `.mp3`, `.m4a`)
-4. **Raw camera / screen-capture footage** (`.mp4`, `.mov`)
-5. **Screenshots / architecture sketches / code snippets**
-6. **Reference videos** (pacing & composition inspiration)
-7. **Existing Remotion or HyperFrames projects**
+An automated, cloud-native pipeline turning narration into broadcast-ready **CODERA** videos (`1080×1920`, `9:16`, `60 FPS`, `H.264 + AAC`) with realistic website/app demonstrations, strict zero-generated-text visual storytelling, and minimal professional subtitles.
 
 ---
 
-## Engine Selection Matrix (Zero Duplicated Work)
+## Automated 8-Stage Pipeline
 
-| Task | Primary Engine | Why |
-|---|---|---|
-| Raw footage cutting, silence/filler removal, repeated take pruning | **Video-use (`tools/video-use/`) + FFmpeg** | Fast deterministic cut lists & take cleanup |
-| Local speech-to-text & word-level Arabic timestamps | **Local Whisper (`tools/scripts/whisper_transcribe.py`)** | Offline, zero paid API cost, word timestamps |
-| Voice cleanup & loudness mastering (`-14.5 LUFS`, RMS envelope) | **FFmpeg (`remotion/scripts/prepare-audio.mjs`)** | Broadcast loudness & audio-reactive motion |
-| Reusable technical explainers, code/terminal/architecture, Arabic captions, covers | **Remotion (`remotion/`)** | Component design system, TypeScript safety, deterministic MP4 |
-| Web-native HTML/CSS/JS kinetic typography & editorial motion clips | **HyperFrames (`hyperframes/`)** | Rapid standalone HTML compositions & snapshot checks |
-
----
-
-## 10-Stage Production Pipeline
-
-1. **Script & Content Analysis (`/create-video`)** — Distill the technical takeaway into a tight `30–60s` arc with a sub-3-second hook and closing CTA **`تابع كوديرا`**.
-2. **Scene Planning & Storyboard (`/storyboard`)** — Map each beat to a distinct visual composition (avoid repeating templates).
-3. **Raw Footage & Voiceover Cleanup (`/edit-video`)** — Remove silences, filler words, and bad/repeated takes via `tools/scripts/auto_edit.py` + `tools/video-use/`, then master audio (`prepare-audio.mjs`).
-4. **Visual Concept Selection** — Choose exact components (`CoderaHookCard`, `ArchitectureDiagram`, `AnimatedCodeBlock`, `AnimatedTerminal`, `TechComparisonSplit`, `AnimatedStatCard`) or HyperFrames HTML canvas.
-5. **Motion Graphics Production (`/motion-graphics`)** — Assemble scenes with purposeful physics, camera choreography, and clean CODERA transitions.
-6. **Animated Arabic RTL Captions (`/captions`)** — Run local Whisper (`whisper_transcribe.py`) to produce synced word-by-word `<CoderaCaptions />` with isolated LTR technical terms.
-7. **Sound Design** — Layer the official CODERA Signature SFX Pack (`remotion/public/sfx/codera/` via `BRAND_THEME.assets.coderaSfx`, complemented by `studio/` & `tech/`) using `<FadedSfxTrack />` with zero audio clicks.
-8. **Browser Preview (`/preview`)** — Preview interactively via Remotion Studio (`npm.cmd run preview`) or `hyperframes preview`.
-9. **Quality Assurance (`/video-qa`)** — Run `typecheck`, `lint:policy`, safe-zone stills inspection (`fast-qa-stills.mjs --safezones`), and visual review for clipping, RTL alignment, and palette compliance.
-10. **Final Render & Publish Pack (`/render`)** — Export `renders/<slug>.mp4` (`1080×1920`, `30fps`, `H.264`, `AAC`, `+faststart`), export 9:16 cover PNG (`/create-cover`), verify with `ffprobe`, and generate `renders/<slug>-publish.md`.
+1. **Narration & Entity Analysis** — Understand the complete narration and list every mentioned website, app, platform, software, AI tool, or company.
+2. **Authentic Asset Collection** — Capture real official website/app screenshots and official brand logos via browser automation:
+   ```bash
+   python3 tools/scripts/capture_web_asset.py <official-url> --slug <slug> --name <asset-name> [--viewport desktop|mobile] [--full-page]
+   ```
+   Never fabricate UI or expose private account data. Report any inaccessible target and use original conceptual visuals.
+3. **Voiceover & Audio Mastering** — Synthesize natural Yemeni Arabic narration via `tools/scripts/gemini_tts_yemeni.py` (`gemini-3.8-flash-tts`, `GEMINI_API_KEY` from env) or clean user-recorded audio, then master to `-14.5 LUFS` & extract `60fps` `audioEnvelope.json`:
+   ```bash
+   node remotion/scripts/prepare-audio.mjs <raw-audio> <slug> --clean --fps=60 --mood=serenity
+   ```
+   Do **NOT** add background music unless explicitly requested.
+4. **Original Anti-Repetition Storyboard** — Compare against previous projects in `remotion/src/projects/` so every new video has an original artistic concept, unique opening, varied camera choreography, and zero slideshow/card repetition. No `references/` folder required.
+5. **Visual-First Scene Animation (ZERO Generated Text)** — Animate authentic screenshots inside `<RealisticWebShowcase />` (cinematic zoom, smooth scroll, cursor clicks, subtle highlight), 3D stages (`ThreeGlassStage`), realistic mockups (`DeviceMockup3D`), and editorial collages (`EditorialCollageStage`). Generate **zero** headlines, floating keywords, text cards, or CTA text. End with `<SnappyStingOutro mode="logo-only" />`.
+6. **Minimal Professional Subtitles** — Sync spoken narration with `<CoderaCaptions />` (bottom center, white `Cairo` Medium/SemiBold `38–44px`, max 2 short lines, subtle dark shadow, no box background, no bouncing words, RTL Arabic + `<bdi dir="ltr">` tech terms).
+7. **Automated QA & Visual Inspection** — Run `npm run typecheck`, `npm run lint:policy -- <slug>`, and `node scripts/fast-qa-stills.mjs <slug> ../previews/<slug> <frames> --safezones`. Inspect frames visually and fix any overlap, sync, or framing defect.
+8. **Broadcast Export & Audit** — Export `1080×1920 @ 60fps` H.264 MP4 (`node scripts/export-video.mjs <slug> --crf=18`) and verify codec/FPS/audio streams via `ffprobe`.

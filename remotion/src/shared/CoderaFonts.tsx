@@ -7,7 +7,8 @@ let fontsPreloaded = false;
 /**
  * CODERA Offline Arabic & Monospace Font Loader
  * Guarantees deterministic, 100%-offline font loading in Chromium/Remotion
- * with zero font flash and perfect Arabic RTL ligature shaping.
+ * with exact Cairo Medium (500), Cairo SemiBold (600), Cairo Bold (700-900),
+ * IBM Plex Sans Arabic, and JetBrains Mono weights.
  */
 export const CoderaFonts: React.FC = () => {
   const [handle] = useState(() =>
@@ -38,8 +39,16 @@ export const CoderaFonts: React.FC = () => {
               weight: '700',
               style: 'normal',
             }),
+            new FontFace('Cairo', `url(${BRAND_THEME.assets.fonts.cairoMedium})`, {
+              weight: '500',
+              style: 'normal',
+            }),
+            new FontFace('Cairo', `url(${BRAND_THEME.assets.fonts.cairoSemiBold})`, {
+              weight: '600',
+              style: 'normal',
+            }),
             new FontFace('Cairo', `url(${BRAND_THEME.assets.fonts.cairoBold})`, {
-              weight: '400 900',
+              weight: '700 900',
               style: 'normal',
             }),
             new FontFace('JetBrains Mono', `url(${BRAND_THEME.assets.fonts.jetbrainsMono})`, {

@@ -1,9 +1,15 @@
 #!/usr/bin/env node
 /**
- * CODERA Studio — New Technical Video Project Scaffolder
+ * CODERA Studio v3.0 — New Visual-First Technical Video Project Scaffolder
+ *
+ * Scaffolds a clean zero-generated-text composition with:
+ *  - Authentic website/app asset folders (`screenshots/`, `logos/`)
+ *  - Minimal professional Cairo subtitles (`CoderaCaptions`)
+ *  - Pure animated original CODERA logo closing (`SnappyStingOutro mode="logo-only"`)
+ *  - Anti-repetition storyboard checklist
  *
  * Usage:
- *   node scripts/new-project.mjs <slug> --title="<العنوان بالعربي>" [--topic="API"]
+ *   node scripts/new-project.mjs <slug> --title="<وصف الفكرة للمشروع فقط>"
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -16,15 +22,13 @@ const REMOTION_ROOT = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
 const rawSlug = args.find((a) => !a.startsWith('--'));
 if (!rawSlug) {
-  console.log('Usage: node scripts/new-project.mjs <slug> --title="<العنوان>" [--topic="BACKEND"]');
+  console.log('Usage: node scripts/new-project.mjs <slug> [--title="<الموضوع>"]');
   process.exit(1);
 }
 
 const slug = rawSlug.startsWith('codera-') ? rawSlug : `codera-${rawSlug}`;
 const titleArg = args.find((a) => a.startsWith('--title='));
-const topicArg = args.find((a) => a.startsWith('--topic='));
 const titleAr = titleArg ? titleArg.slice('--title='.length).replace(/^"|"$/g, '') : slug;
-const topicEn = topicArg ? topicArg.slice('--topic='.length).replace(/^"|"$/g, '') : 'SOFTWARE ENGINEERING';
 
 const pascal = slug
   .split(/[-_]+/)
@@ -42,11 +46,28 @@ if (fs.existsSync(projDir)) {
 }
 
 fs.mkdirSync(scenesDir, { recursive: true });
-fs.mkdirSync(inputDir, { recursive: true });
+fs.mkdirSync(path.join(inputDir, 'screenshots'), { recursive: true });
+fs.mkdirSync(path.join(inputDir, 'logos'), { recursive: true });
 
 fs.writeFileSync(
   path.join(projDir, 'storyboard.md'),
-  `- **Brand:** CODERA\n- **Preset:** Premium Hybrid Motion Design\n- **Format:** 1080×1920 (9:16), 60fps\n- **Closing CTA:** تابع كوديرا\n\n## Scene Plan\n\n1. **00:00–00:04 — Hook:** Opening technical hook + kinetic headline\n2. **00:04–00:20 — Visual Explanation:** Editorial Collage / 3D / UI Mockup / Diagram\n3. **00:20–00:30 — Takeaway & Outro:** Practical takeaway + CODERA Outro ("تابع كوديرا")\n`,
+  `# Storyboard — ${titleAr} (\`${slug}\`)
+
+- **Brand:** CODERA (untouched original logo, official turquoise/silver palette, authentic third-party UI colors preserved)
+- **Creative Direction:** Realistic Hybrid Motion Design + Authentic Website/App Demonstrations
+- **Strict Text Rule:** ZERO generated on-screen text (no headlines, no text cards, no floating words, no CTA text). Only minimal white Cairo Medium/SemiBold (38–44px) synced voiceover subtitles + authentic text inside real screenshots/logos/code.
+- **Format:** 1080×1920 (9:16), 60fps, H.264 + AAC, no background music unless explicitly requested
+- **Closing:** Professional animation of the untouched original CODERA logo (\`SnappyStingOutro mode="logo-only"\`)
+
+## Anti-Repetition Check (Compare vs Previous Projects)
+- Unique opening sequence (do NOT reuse previous video openings or generic floating cards):
+- Mentioned websites/tools & authentic assets captured via \`tools/scripts/capture_web_asset.py\`:
+
+## Scene Plan
+1. **00:00–00:05 — Opening Visual Hook:** Original visual metaphor / 3D object / real interface motion (ZERO generated headlines)
+2. **00:05–00:25 — Authentic Interface Demonstrations:** Real captured screenshots + official logos + smooth zoom/scroll/cursor (\`RealisticWebShowcase\`)
+3. **00:25–00:28 — Closing Logo Animation:** \`SnappyStingOutro mode="logo-only"\`
+`,
   'utf8'
 );
 
@@ -57,16 +78,24 @@ fs.writeFileSync(
 export const ${configConst} = {
   slug: '${slug}',
   titleAr: '${titleAr.replace(/'/g, "\\'")}',
-  topicEn: '${topicEn.replace(/'/g, "\\'")}',
   fps: STUDIO_DEFAULTS.fps,
   width: STUDIO_DEFAULTS.width,
   height: STUDIO_DEFAULTS.height,
   scenes: {
-    hook: secToFrames(5),
+    opening: secToFrames(5),
     outro: secToFrames(3),
   },
   totalDurationInFrames: secToFrames(8),
 } as const;
+`,
+  'utf8'
+);
+
+fs.writeFileSync(
+  path.join(projDir, 'captions.ts'),
+  `import type { CaptionPhrase } from '../../shared';
+
+export const ${configConst.replace(/_CONFIG$/, '_CAPTIONS')}: CaptionPhrase[] = [];
 `,
   'utf8'
 );
@@ -77,11 +106,13 @@ fs.writeFileSync(
 import { AbsoluteFill, Sequence } from 'remotion';
 import {
   CameraRig,
+  CoderaCaptions,
   CoderaFonts,
-  CoderaHookCard,
   SnappyStingOutro,
+  ThreeGlassStage,
   TopCornerSignature,
 } from '../../shared';
+import { ${configConst.replace(/_CONFIG$/, '_CAPTIONS')} } from './captions';
 import { ${configConst} } from './config';
 
 export const ${pascal}Main: React.FC = () => {
@@ -91,23 +122,22 @@ export const ${pascal}Main: React.FC = () => {
     <AbsoluteFill dir="rtl" lang="ar">
       <CoderaFonts />
 
-      <Sequence from={0} durationInFrames={scenes.hook}>
+      {/* Replace with bespoke visual-first scenes & RealisticWebShowcase authentic captures (ZERO generated text) */}
+      <Sequence from={0} durationInFrames={scenes.opening}>
         <CameraRig theme="dark">
-          <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'center', padding: '0 80px' }}>
-            <CoderaHookCard
-              badge="${topicEn}"
-              headline="${titleAr.replace(/"/g, '\\"')}"
-              subtitle="شرح تقني عملي من فريق كوديرا"
-            />
-          </AbsoluteFill>
+          <ThreeGlassStage objectPreset="crystal-core" showShaderBackdrop />
         </CameraRig>
       </Sequence>
 
-      <Sequence from={scenes.hook} durationInFrames={scenes.outro}>
-        <SnappyStingOutro mode="codera-cta" />
+      <Sequence from={scenes.opening} durationInFrames={scenes.outro}>
+        <SnappyStingOutro mode="logo-only" />
       </Sequence>
 
-      <TopCornerSignature outroStartFrame={scenes.hook} />
+      <Sequence from={0} durationInFrames={scenes.opening}>
+        <CoderaCaptions phrases={${configConst.replace(/_CONFIG$/, '_CAPTIONS')}} hideAfterFrame={scenes.opening - 10} />
+      </Sequence>
+
+      <TopCornerSignature outroStartFrame={scenes.opening} showLabel={false} />
     </AbsoluteFill>
   );
 };
@@ -134,5 +164,6 @@ if (!rootSrc.includes(`./projects/${slug}/Main`)) {
   fs.writeFileSync(rootPath, rootSrc, 'utf8');
 }
 
-console.log(`[CODERA] Created project: src/projects/${slug}/`);
+console.log(`[CODERA] Created visual-first project: src/projects/${slug}/`);
+console.log(`[CODERA] Asset folders ready: public/inputs/${slug}/{screenshots,logos}/`);
 console.log(`[CODERA] Registered composition "${slug}" in src/Root.tsx`);

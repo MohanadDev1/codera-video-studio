@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 /**
- * CODERA Studio — Automated Brand & Quality Policy Linter
+ * CODERA Studio — Automated Brand & Quality Policy Linter (v3.0)
  *
  * Enforces:
  *  - Arabic RTL root (`dir="rtl"` and `lang="ar"`) in `Main.tsx`
  *  - ZERO purple / violet / magenta hex colors in CODERA compositions
  *  - ZERO legacy previous-creator references
  *  - ZERO static SVG `<defs>` `id="..."` collisions (requires `useId()`)
- *  - Closing CTA presence (`تابع كوديرا` or `SnappyStingOutro`)
+ *  - Official CODERA closing logo animation (`SnappyStingOutro`)
  *  - Presence of `storyboard.md`
  *
  * Usage:
@@ -40,7 +40,6 @@ function isPurpleHex(hex) {
   const r = parseInt(clean.slice(0, 2), 16);
   const g = parseInt(clean.slice(2, 4), 16);
   const b = parseInt(clean.slice(4, 6), 16);
-  // Purple/violet signature: high red & blue, clearly lower green
   return r > 90 && b > 120 && g < Math.min(r, b) * 0.72;
 }
 
@@ -89,8 +88,8 @@ function lintProject(slug) {
     if (!mainSrc.includes('dir="rtl"') || !mainSrc.includes('lang="ar"')) {
       push('error', 'RTL_ROOT_REQUIRED', mainTsx, 'Main.tsx must declare dir="rtl" and lang="ar".');
     }
-    if (!mainSrc.includes('SnappyStingOutro') && !mainSrc.includes('تابع كوديرا')) {
-      push('warning', 'OUTRO_CTA_CHECK', mainTsx, 'Include SnappyStingOutro or closing CTA "تابع كوديرا".');
+    if (!mainSrc.includes('SnappyStingOutro')) {
+      push('warning', 'OUTRO_LOGO_CHECK', mainTsx, 'Include SnappyStingOutro (mode="logo-only") to end with the original CODERA logo animation.');
     }
   } else {
     push('error', 'MAIN_MISSING', mainTsx, 'Main.tsx is missing.');

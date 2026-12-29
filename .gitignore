@@ -72,6 +72,7 @@ venv/
 .env
 .env.*
 !.env.example
+.gemini-voice-cache.json
 
 # --- OS & IDE files ---
 .DS_Store
