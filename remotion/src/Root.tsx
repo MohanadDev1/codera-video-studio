@@ -11,10 +11,31 @@ import {
   CoderaAntigravityMobileCover,
   CoderaAntigravityMobileMain,
 } from './projects/codera-antigravity-mobile/Main';
+import { CODERA_ANTIGRAVITY_TOOLS_CONFIG } from './projects/codera-antigravity-tools/config';
+import {
+  CoderaAntigravityToolsCover,
+  CoderaAntigravityToolsMain,
+} from './projects/codera-antigravity-tools/Main';
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id={CODERA_ANTIGRAVITY_TOOLS_CONFIG.slug}
+        component={CoderaAntigravityToolsMain}
+        durationInFrames={CODERA_ANTIGRAVITY_TOOLS_CONFIG.totalDurationInFrames}
+        fps={CODERA_ANTIGRAVITY_TOOLS_CONFIG.fps}
+        width={CODERA_ANTIGRAVITY_TOOLS_CONFIG.width}
+        height={CODERA_ANTIGRAVITY_TOOLS_CONFIG.height}
+      />
+      <Composition
+        id={CODERA_ANTIGRAVITY_TOOLS_CONFIG.coverSlug}
+        component={CoderaAntigravityToolsCover}
+        durationInFrames={1}
+        fps={CODERA_ANTIGRAVITY_TOOLS_CONFIG.fps}
+        width={CODERA_ANTIGRAVITY_TOOLS_CONFIG.width}
+        height={CODERA_ANTIGRAVITY_TOOLS_CONFIG.height}
+      />
       <Composition
         id={CODERA_API_DEMO_CONFIG.slug}
         component={CoderaApiDemoMain}
