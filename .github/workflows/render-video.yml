@@ -1,0 +1,54 @@
+name: CODERA Cloud Video Render
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition_id:
+        description: "Composition ID / project slug (e.g. codera-antigravity-tools)"
+        required: true
+        type: string
+        default: "codera-antigravity-tools"
+      crf:
+        description: "H.264 CRF quality (14-24, lower = higher quality)"
+        required: false
+        type: string
+        default: "18"
+
+jobs:
+  render:
+    name: Render CODERA Video in Cloud
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: "remotion/package-lock.json"
+
+      - name: Install dependencies
+        working-directory: remotion
+        run: npm ci
+
+      - name: Typecheck & CODERA Policy Lint
+        working-directory: remotion
+        run: |
+          npm run typecheck
+          npm run lint:policy -- --slug="${{ inputs.composition_id }}"
+
+      - name: Render Broadcast MP4 (1080x1920, 60fps)
+        working-directory: remotion
+        run: |
+          npm run export -- "${{ inputs.composition_id }}" --crf="${{ inputs.crf }}" --concurrency=4
+
+      - name: Upload Rendered MP4 Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: codera-render-${{ inputs.composition_id }}
+          path: renders/${{ inputs.composition_id }}.mp4
+          retention-days: 14
