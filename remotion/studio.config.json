@@ -67,10 +67,69 @@
     "dialect": "ar-YE",
     "defaultVoice": "voice_5n0j9opd1v04",
     "defaultVoiceName": "يمني تقني دافئ وطبيعي (CODERA Yemeni Tech Narrator)",
-    "defaultDeliveryStyle": "natural conversational Yemeni Arabic, warm, cinematic storyteller, engaging, clear and confident",
-    "style": "natural everyday Yemeni Arabic (بالبلدي باللهجة اليمنية) with fluent English technical pronunciation",
+    "defaultDeliveryStyle": "natural conversational Yemeni Arabic, warm, expressive dynamic pitch per sentence, cinematic storyteller, engaging, clear and confident",
+    "secondaryVoice": "voice_px8ljy40eul5",
+    "secondaryVoiceName": "يمني عميق سينمائي (CODERA Yemeni Deep Cinematic)",
+    "secondaryDeliveryStyle": "deep cinematic movie-trailer voice in natural everyday Yemeni Arabic, rich baritone resonance with lively dynamic pitch shifts and expressive intonation changes on every sentence (never monotone)",
+    "approvedVoices": {
+      "primary": {
+        "id": "voice_5n0j9opd1v04",
+        "alias": "voice1",
+        "nameAr": "يمني تقني دافئ وطبيعي",
+        "nameEn": "Yemeni Warm Tech",
+        "style": "natural conversational Yemeni Arabic, warm, expressive dynamic pitch per sentence, clear and confident"
+      },
+      "secondary": {
+        "id": "voice_px8ljy40eul5",
+        "alias": "voice2",
+        "nameAr": "يمني عميق سينمائي",
+        "nameEn": "Yemeni Deep Cinematic",
+        "style": "deep cinematic Yemeni Arabic, rich low baritone with expressive dynamic pitch variation across every sentence, never flat or monotone"
+      }
+    },
+    "dynamicPitchVariation": {
+      "enabled": true,
+      "mode": "per-sentence-prosody",
+      "rule": "Never stay on a single flat pitch register; shift pitch height, intonation contour, and emphasis naturally on every sentence/beat according to meaning, punctuation, and storytelling tension."
+    },
+    "style": "natural everyday Yemeni Arabic (بالبلدي باللهجة اليمنية) with dynamic per-sentence pitch variation and fluent English technical pronunciation",
     "loudnessLufs": -14.5,
     "truePeakDbfs": -1.5
+  },
+  "soundDesign": {
+    "enabled": true,
+    "adaptivePerVideo": true,
+    "formatAgnostic": true,
+    "assumeStorytelling": false,
+    "fixedTemplatesAllowed": false,
+    "strictNonMusicalPolicy": {
+      "musicalInstrumentsAllowed": false,
+      "instrumentalMusicAllowed": false,
+      "musicalBeatsAllowed": false,
+      "instrumentImitationsAllowed": false,
+      "melodicOrPitchedSynthsAllowed": false,
+      "allowedCategories": [
+        "natural-environmental-ambience",
+        "non-musical-cinematic-effects",
+        "realistic-foley",
+        "natural-unprocessed-human-vocalizations",
+        "intentional-silence"
+      ],
+      "fallbackOnUncertainty": "natural-ambience-or-silence",
+      "forceUnnecessaryEffects": false
+    },
+    "mixing": {
+      "voicePriorityDucking": true,
+      "ambienceDuckDepth": 0.55,
+      "smoothCrossfades": true,
+      "targetMasterLufs": -14.5,
+      "truePeakDbfs": -1.5
+    },
+    "libraryCatalogPath": "remotion/public/sfx/adaptive-library/catalog.json",
+    "usageRegistryPath": "remotion/.sound-asset-registry.json",
+    "analyzerScript": "tools/scripts/sound_design.py",
+    "complianceScript": "tools/scripts/sound_compliance.py",
+    "libraryScript": "tools/scripts/sound_library.py"
   },
   "video": {
     "aspectRatio": "9:16",
@@ -91,7 +150,7 @@
     ]
   },
   "creativeDirection": {
-    "preset": "script-driven-motion-graphics",
+    "preset": "cinematic-3d-commercial-pbr",
     "scriptDrivenArtDirection": true,
     "contentAdaptiveModes": [
       "historical-tech",
@@ -100,6 +159,53 @@
       "intro-promo",
       "tech-concept"
     ],
+    "cinematic3D": {
+      "enabledByDefault": true,
+      "renderingEngine": "Cinematic3DCommercialCanvas",
+      "physicsEngine": "Physics3D",
+      "pbrRendering": true,
+      "beveledRoundedGeometry": true,
+      "surfaceImperfections": true,
+      "materials": [
+        "brushedMetal",
+        "polishedChrome",
+        "anodizedTitanium",
+        "opticalGlass",
+        "mattePolycarbonate",
+        "glossyCeramic",
+        "darkLiquid",
+        "coderaTealMetal"
+      ],
+      "cameraChoreography": [
+        "macro-closeup",
+        "orbital-reveal",
+        "dolly-in",
+        "dolly-out",
+        "dynamic-tracking",
+        "low-angle-hero",
+        "overhead-flatlay",
+        "speed-ramp-push"
+      ],
+      "lighting": [
+        "studio-softbox-pmrem",
+        "cinematic-rim-lighting",
+        "realistic-shadows-and-ao",
+        "volumetric-depth-particles",
+        "controlled-bloom"
+      ],
+      "physics": [
+        "gravity-momentum-inertia",
+        "collisions-and-bouncing",
+        "fractures-and-scattered-debris",
+        "liquids-smoke-steam"
+      ],
+      "qualityBenchmark": {
+        "referenceProject": "codera-nokia-story",
+        "copyBenchmarkObjectsOrStory": false
+      }
+    },
+    "visualOnlyComprehension": true,
+    "avoidUnnecessaryTextAndSubtitles": true,
     "cartoonCharactersAllowed": false,
     "requirePersonalReferenceImages": false,
     "strictAssetDeduplication": true,
@@ -116,12 +222,12 @@
     "backgroundMusicByDefault": false,
     "preventRepetitiveDesigns": true,
     "styleMix": {
-      "mixedMediaEditorialCollage": 0.15,
-      "cinematicMotionGraphics": 0.35,
-      "threeDMotionDesign": 0.25,
-      "premiumUiUxMotion": 0.15,
-      "kineticTypography": 0.0,
-      "technicalExplainerAnimation": 0.1
+      "threeDMotionDesign": 0.6,
+      "cinematicMotionGraphics": 0.2,
+      "premiumUiUxMotion": 0.12,
+      "technicalExplainerAnimation": 0.08,
+      "mixedMediaEditorialCollage": 0.0,
+      "kineticTypography": 0.0
     }
   },
   "publishing": {

@@ -55,6 +55,7 @@ remotion/public/inputs/**
 *.wav
 !remotion/public/sfx/*.wav
 !remotion/public/sfx/**/*.wav
+remotion/public/sfx/adaptive-library/**/*.wav
 
 # --- Temporary, scratch & Python virtualenvs ---
 scratch/

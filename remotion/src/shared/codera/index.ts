@@ -68,3 +68,40 @@ export type {
   KineticDataFlowProps,
   MorphingGeometryStageProps,
 } from './MotionGraphicsKit';
+
+export {
+  PBR_MATERIAL_PRESETS,
+  createRoundedBoxGeometry,
+  createSurfaceImperfectionTexture,
+  StudioSoftboxEnvironment,
+  StudioCommercialLighting,
+  Atmospheric3DParticles,
+  CinematicCameraRig,
+  Cinematic3DCommercialCanvas,
+} from './Cinematic3DCommercialKit';
+export type {
+  CinematicCameraMode,
+  LightingPreset,
+  PbrMaterialPreset,
+  PbrMaterialSpec,
+  CinematicCameraRigProps,
+  Cinematic3DCommercialCanvasProps,
+} from './Cinematic3DCommercialKit';
+
+export {
+  createSeededRng,
+  computeSpeedRamp,
+  simulateGravityBounce,
+  simulateFractureDebris,
+  simulateSteamPlume,
+  computeImpactShake,
+} from './Physics3D';
+export type {
+  Vec3,
+  RigidBodyState,
+  GravityBounceParams,
+  FractureShardState,
+  FractureDebrisParams,
+  SteamParticleState,
+} from './Physics3D';
+

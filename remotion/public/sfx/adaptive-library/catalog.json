@@ -1,0 +1,1313 @@
+{
+  "schemaVersion": "1.0",
+  "builtAt": "2026-12-30T22:07:23.690713+00:00",
+  "policy": "STRICT_NON_MUSICAL_ONLY",
+  "summary": {
+    "totalCompliantAssets": 45,
+    "byCategory": {
+      "ambience": 10,
+      "foley": 20,
+      "cinematic": 15,
+      "vocal": 0
+    },
+    "quarantinedLegacyMusicalCount": 25
+  },
+  "assets": [
+    {
+      "id": "amb-room-quiet-studio",
+      "src": "sfx/adaptive-library/ambience/room-quiet-studio.wav",
+      "category": "ambience",
+      "environments": [
+        "studio",
+        "minimal",
+        "explainer",
+        "commentary",
+        "abstract",
+        "clean"
+      ],
+      "actions": [],
+      "moods": [
+        "calm",
+        "focused",
+        "authoritative",
+        "contemplative",
+        "neutral"
+      ],
+      "intensity": "subtle",
+      "description": "Ultra-clean quiet indoor studio air presence",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 20.0,
+      "compliance": "PASS",
+      "spectralFlatness": 0.419
+    },
+    {
+      "id": "amb-office-airflow-soft",
+      "src": "sfx/adaptive-library/ambience/office-airflow-soft.wav",
+      "category": "ambience",
+      "environments": [
+        "office",
+        "workspace",
+        "coding",
+        "university",
+        "lab",
+        "startup",
+        "corporate"
+      ],
+      "actions": [],
+      "moods": [
+        "instructional",
+        "focused",
+        "curious",
+        "calm"
+      ],
+      "intensity": "subtle",
+      "description": "Soft quiet office/lab ventilation airflow",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 20.0,
+      "compliance": "PASS",
+      "spectralFlatness": 0.579
+    },
+    {
+      "id": "amb-server-rack-airflow",
+      "src": "sfx/adaptive-library/ambience/server-rack-airflow.wav",
+      "category": "ambience",
+      "environments": [
+        "server",
+        "datacenter",
+        "cloud",
+        "network",
+        "ai",
+        "cyber",
+        "hardware",
+        "terminal"
+      ],
+      "actions": [],
+      "moods": [
+        "technical",
+        "tense",
+        "authoritative",
+        "urgent"
+      ],
+      "intensity": "medium",
+      "description": "Broadband non-tonal data center server airflow",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 20.0,
+      "compliance": "PASS",
+      "spectralFlatness": 0.738
+    },
+    {
+      "id": "amb-rain-soft-window",
+      "src": "sfx/adaptive-library/ambience/rain-soft-window.wav",
+      "category": "ambience",
+      "environments": [
+        "rain",
+        "reflective",
+        "night",
+        "window",
+        "cozy",
+        "indoor"
+      ],
+      "actions": [],
+      "moods": [
+        "contemplative",
+        "warm",
+        "melancholic",
+        "calm"
+      ],
+      "intensity": "medium",
+      "description": "Gentle natural rain patter on glass window",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 20.0,
+      "compliance": "PASS",
+      "spectralFlatness": 0.815
+    },
+    {
+      "id": "amb-wind-open-breeze",
+      "src": "sfx/adaptive-library/ambience/wind-open-breeze.wav",
+      "category": "ambience",
+      "environments": [
+        "outdoor",
+        "city",
+        "nature",
+        "travel",
+        "global",
+        "earth",
+        "historical"
+      ],
+      "actions": [],
+      "moods": [
+        "open",
+        "curious",
+        "dramatic",
+        "epic"
+      ],
+      "intensity": "medium",
+      "description": "Natural outdoor open-air wind breeze",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 20.0,
+      "compliance": "PASS",
+      "spectralFlatness": 0.374
+    },
+    {
+      "id": "amb-wind-high-altitude",
+      "src": "sfx/adaptive-library/ambience/wind-high-altitude.wav",
+      "category": "ambience",
+      "environments": [
+        "sky",
+        "space",
+        "tower",
+        "telecom",
+        "summit",
+        "empire",
+        "scale"
+      ],
+      "actions": [],
+      "moods": [
+        "dramatic",
+        "tense",
+        "epic",
+        "urgent"
+      ],
+      "intensity": "medium",
+      "description": "Atmospheric high-altitude wind rush",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 20.0,
+      "compliance": "PASS",
+      "spectralFlatness": 0.647
+    },
+    {
+      "id": "amb-cafe-room-warmth",
+      "src": "sfx/adaptive-library/ambience/cafe-room-warmth.wav",
+      "category": "ambience",
+      "environments": [
+        "cafe",
+        "coffee",
+        "meeting",
+        "casual",
+        "social",
+        "everyday",
+        "retail"
+      ],
+      "actions": [],
+      "moods": [
+        "warm",
+        "light",
+        "amused",
+        "friendly"
+      ],
+      "intensity": "subtle",
+      "description": "Warm indoor cafe/meeting room ambience",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 20.0,
+      "compliance": "PASS",
+      "spectralFlatness": 0.536
+    },
+    {
+      "id": "amb-night-outdoor-air",
+      "src": "sfx/adaptive-library/ambience/night-outdoor-air.wav",
+      "category": "ambience",
+      "environments": [
+        "night",
+        "mystery",
+        "secret",
+        "late",
+        "quiet-street"
+      ],
+      "actions": [],
+      "moods": [
+        "mysterious",
+        "tense",
+        "contemplative",
+        "calm"
+      ],
+      "intensity": "subtle",
+      "description": "Calm nocturnal outdoor breeze and open air",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 20.0,
+      "compliance": "PASS",
+      "spectralFlatness": 0.428
+    },
+    {
+      "id": "amb-workshop-factory-air",
+      "src": "sfx/adaptive-library/ambience/workshop-factory-air.wav",
+      "category": "ambience",
+      "environments": [
+        "factory",
+        "industrial",
+        "manufacturing",
+        "engineering",
+        "automotive",
+        "hardware"
+      ],
+      "actions": [],
+      "moods": [
+        "grounded",
+        "technical",
+        "historical",
+        "focused"
+      ],
+      "intensity": "medium",
+      "description": "Industrial workshop & factory ventilation ambience",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 20.0,
+      "compliance": "PASS",
+      "spectralFlatness": 0.601
+    },
+    {
+      "id": "amb-ocean-distant-surf",
+      "src": "sfx/adaptive-library/ambience/ocean-distant-surf.wav",
+      "category": "ambience",
+      "environments": [
+        "ocean",
+        "sea",
+        "viking",
+        "coastal",
+        "voyage",
+        "nature"
+      ],
+      "actions": [],
+      "moods": [
+        "epic",
+        "calm",
+        "contemplative",
+        "historical"
+      ],
+      "intensity": "medium",
+      "description": "Soft distant natural ocean surf waves",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 20.0,
+      "compliance": "PASS",
+      "spectralFlatness": 0.651
+    },
+    {
+      "id": "foley-paper-page-turn",
+      "src": "sfx/adaptive-library/foley/paper-page-turn.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "paper",
+        "document",
+        "book",
+        "archive",
+        "patent",
+        "article",
+        "reading",
+        "step"
+      ],
+      "moods": [
+        "calm",
+        "historical",
+        "instructional",
+        "curious"
+      ],
+      "intensity": "subtle",
+      "description": "Crisp dry paper page turn",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 0.62,
+      "compliance": "PASS",
+      "spectralFlatness": 0.736
+    },
+    {
+      "id": "foley-paper-folder-shuffle",
+      "src": "sfx/adaptive-library/foley/paper-folder-shuffle.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "archive",
+        "files",
+        "research",
+        "plan",
+        "report",
+        "documents"
+      ],
+      "moods": [
+        "focused",
+        "historical",
+        "analytical"
+      ],
+      "intensity": "subtle",
+      "description": "Archival paper folder shuffle",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 1.05,
+      "compliance": "PASS",
+      "spectralFlatness": 0.771
+    },
+    {
+      "id": "foley-coffee-pour-liquid",
+      "src": "sfx/adaptive-library/foley/coffee-pour-liquid.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "coffee",
+        "tea",
+        "pour",
+        "liquid",
+        "drink",
+        "pot",
+        "cafe"
+      ],
+      "moods": [
+        "warm",
+        "light",
+        "amused",
+        "cozy"
+      ],
+      "intensity": "medium",
+      "description": "Realistic liquid pouring into cup",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 2.4,
+      "compliance": "PASS",
+      "spectralFlatness": 0.819
+    },
+    {
+      "id": "foley-wood-desk-knock",
+      "src": "sfx/adaptive-library/foley/wood-desk-knock.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "place",
+        "table",
+        "desk",
+        "knock",
+        "emphasize",
+        "point"
+      ],
+      "moods": [
+        "grounded",
+        "authoritative",
+        "calm"
+      ],
+      "intensity": "subtle",
+      "description": "Dry physical wooden desk tap",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 0.28,
+      "compliance": "PASS",
+      "spectralFlatness": 0.419
+    },
+    {
+      "id": "foley-metal-latch-click",
+      "src": "sfx/adaptive-library/foley/metal-latch-click.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "lock",
+        "security",
+        "hardware",
+        "assemble",
+        "device",
+        "mount",
+        "connect"
+      ],
+      "moods": [
+        "technical",
+        "tense",
+        "authoritative"
+      ],
+      "intensity": "medium",
+      "description": "Crisp mechanical metal latch snap",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 0.26,
+      "compliance": "PASS",
+      "spectralFlatness": 0.797
+    },
+    {
+      "id": "foley-footsteps-corridor",
+      "src": "sfx/adaptive-library/foley/footsteps-corridor.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "walk",
+        "stairs",
+        "floors",
+        "hallway",
+        "arrive",
+        "approach"
+      ],
+      "moods": [
+        "grounded",
+        "narrative",
+        "curious"
+      ],
+      "intensity": "medium",
+      "description": "Natural irregular footsteps in corridor",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 2.6,
+      "compliance": "PASS",
+      "spectralFlatness": 0.691
+    },
+    {
+      "id": "foley-pen-sketch-paper",
+      "src": "sfx/adaptive-library/foley/pen-sketch-paper.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "write",
+        "plan",
+        "sketch",
+        "design",
+        "draft",
+        "notes",
+        "blueprint"
+      ],
+      "moods": [
+        "focused",
+        "calm",
+        "instructional"
+      ],
+      "intensity": "subtle",
+      "description": "Organic pen/pencil writing on paper",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 1.4,
+      "compliance": "PASS",
+      "spectralFlatness": 0.648
+    },
+    {
+      "id": "foley-cardboard-box-slide",
+      "src": "sfx/adaptive-library/foley/cardboard-box-slide.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "slide",
+        "move",
+        "product",
+        "package",
+        "card",
+        "panel"
+      ],
+      "moods": [
+        "grounded",
+        "light",
+        "practical"
+      ],
+      "intensity": "subtle",
+      "description": "Physical object sliding smoothly across table",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 0.72,
+      "compliance": "PASS",
+      "spectralFlatness": 0.6
+    },
+    {
+      "id": "foley-printer-roller-feed",
+      "src": "sfx/adaptive-library/foley/printer-roller-feed.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "print",
+        "scan",
+        "barcode",
+        "factory",
+        "machine",
+        "feed"
+      ],
+      "moods": [
+        "technical",
+        "historical",
+        "focused"
+      ],
+      "intensity": "medium",
+      "description": "Mechanical paper roller feed friction",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 1.15,
+      "compliance": "PASS",
+      "spectralFlatness": 0.838
+    },
+    {
+      "id": "foley-rain-drop-close",
+      "src": "sfx/adaptive-library/foley/rain-drop-close.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "drop",
+        "water",
+        "fresh",
+        "idea",
+        "spark",
+        "liquid"
+      ],
+      "moods": [
+        "clean",
+        "calm",
+        "curious"
+      ],
+      "intensity": "subtle",
+      "description": "Organic crisp water droplet splash",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 0.34,
+      "compliance": "PASS",
+      "spectralFlatness": 0.778
+    },
+    {
+      "id": "cin-air-whoosh-fast",
+      "src": "sfx/adaptive-library/cinematic/air-whoosh-fast.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "transition",
+        "fast-cut",
+        "zoom",
+        "pan",
+        "wipe",
+        "swipe"
+      ],
+      "moods": [
+        "energetic",
+        "dynamic",
+        "urgent"
+      ],
+      "intensity": "medium",
+      "description": "Fast stereo broadband air displacement whoosh",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 0.52,
+      "compliance": "PASS",
+      "spectralFlatness": 0.712
+    },
+    {
+      "id": "cin-air-whoosh-deep",
+      "src": "sfx/adaptive-library/cinematic/air-whoosh-deep.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "transition",
+        "time-jump",
+        "reveal",
+        "scale",
+        "perspective"
+      ],
+      "moods": [
+        "dramatic",
+        "epic",
+        "tense"
+      ],
+      "intensity": "medium",
+      "description": "Deep low-pass cinematic air sweep",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 0.88,
+      "compliance": "PASS",
+      "spectralFlatness": 0.457
+    },
+    {
+      "id": "cin-air-whoosh-silk",
+      "src": "sfx/adaptive-library/cinematic/air-whoosh-silk.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "transition",
+        "soft-cut",
+        "ui-slide",
+        "layer-shift",
+        "clean-reveal"
+      ],
+      "moods": [
+        "calm",
+        "instructional",
+        "minimal",
+        "warm"
+      ],
+      "intensity": "subtle",
+      "description": "Delicate soft silk-air movement",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 0.65,
+      "compliance": "PASS",
+      "spectralFlatness": 0.773
+    },
+    {
+      "id": "cin-wind-swell-nonmusical",
+      "src": "sfx/adaptive-library/cinematic/wind-swell-nonmusical.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "build",
+        "anticipation",
+        "turn",
+        "reveal",
+        "climax"
+      ],
+      "moods": [
+        "tense",
+        "dramatic",
+        "curious"
+      ],
+      "intensity": "medium",
+      "description": "Broadband wind-pressure anticipation swell (zero synth tone)",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 1.65,
+      "compliance": "PASS",
+      "spectralFlatness": 0.681
+    },
+    {
+      "id": "cin-static-crackle-short",
+      "src": "sfx/adaptive-library/cinematic/static-crackle-short.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "error",
+        "glitch",
+        "bug",
+        "crash",
+        "404",
+        "network-fail",
+        "signal"
+      ],
+      "moods": [
+        "tense",
+        "technical",
+        "urgent"
+      ],
+      "intensity": "medium",
+      "description": "Short dry analog/digital static burst (zero tonal beep)",
+      "license": "CC0-procedural-nonmusical",
+      "durationSec": 0.28,
+      "compliance": "PASS",
+      "spectralFlatness": 0.716
+    },
+    {
+      "id": "ext-codera-click-double",
+      "src": "sfx/codera/click-double.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "double-click",
+        "open",
+        "launch",
+        "ui"
+      ],
+      "moods": [
+        "instructional",
+        "technical"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (click-double)",
+      "license": "CC0-procedural",
+      "durationSec": 0.68,
+      "compliance": "PASS",
+      "spectralFlatness": 0.5
+    },
+    {
+      "id": "ext-codera-scroll-ticks",
+      "src": "sfx/codera/scroll-ticks.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "scroll",
+        "timeline",
+        "counter",
+        "dial"
+      ],
+      "moods": [
+        "technical",
+        "clean"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (scroll-ticks)",
+      "license": "CC0-procedural",
+      "durationSec": 0.98,
+      "compliance": "PASS",
+      "spectralFlatness": 0.669
+    },
+    {
+      "id": "ext-codera-shutter-snap",
+      "src": "sfx/codera/shutter-snap.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "camera",
+        "photo",
+        "screenshot",
+        "image",
+        "capture",
+        "webcam",
+        "scan"
+      ],
+      "moods": [
+        "clean",
+        "curious",
+        "technical"
+      ],
+      "intensity": "medium",
+      "description": "Verified CC0 studio asset (shutter-snap)",
+      "license": "CC0-procedural",
+      "durationSec": 0.62,
+      "compliance": "PASS",
+      "spectralFlatness": 0.823
+    },
+    {
+      "id": "ext-codera-sweep-air",
+      "src": "sfx/codera/sweep-air.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "transition",
+        "air",
+        "pan",
+        "reveal"
+      ],
+      "moods": [
+        "clean",
+        "calm",
+        "dynamic"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (sweep-air)",
+      "license": "CC0-procedural",
+      "durationSec": 1.56,
+      "compliance": "PASS",
+      "spectralFlatness": 0.487
+    },
+    {
+      "id": "ext-codera-tap-ui",
+      "src": "sfx/codera/tap-ui.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "tap",
+        "touch",
+        "mobile",
+        "ui"
+      ],
+      "moods": [
+        "clean",
+        "practical"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (tap-ui)",
+      "license": "CC0-procedural",
+      "durationSec": 0.14,
+      "compliance": "PASS",
+      "spectralFlatness": 0.267
+    },
+    {
+      "id": "ext-codera-whoosh-cinematic",
+      "src": "sfx/codera/whoosh-cinematic.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "transition",
+        "camera-move",
+        "reveal"
+      ],
+      "moods": [
+        "dramatic",
+        "dynamic"
+      ],
+      "intensity": "medium",
+      "description": "Verified CC0 studio asset (whoosh-cinematic)",
+      "license": "CC0-procedural",
+      "durationSec": 1.13,
+      "compliance": "PASS",
+      "spectralFlatness": 0.363
+    },
+    {
+      "id": "ext-studio-click",
+      "src": "sfx/studio/click.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "click",
+        "button",
+        "ui",
+        "select",
+        "cursor"
+      ],
+      "moods": [
+        "instructional",
+        "clean",
+        "technical"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (click)",
+      "license": "CC0-1.0",
+      "durationSec": 0.09,
+      "compliance": "PASS",
+      "spectralFlatness": 0.485
+    },
+    {
+      "id": "ext-studio-cloth-whoosh",
+      "src": "sfx/studio/cloth-whoosh.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "transition",
+        "soft-cut",
+        "reveal",
+        "slide"
+      ],
+      "moods": [
+        "calm",
+        "warm",
+        "clean"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (cloth-whoosh)",
+      "license": "CC0-1.0",
+      "durationSec": 0.359,
+      "compliance": "PASS",
+      "spectralFlatness": 0.494
+    },
+    {
+      "id": "ext-studio-glitch-trans",
+      "src": "sfx/studio/glitch-trans.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "glitch",
+        "error",
+        "bug",
+        "crash",
+        "system-fail"
+      ],
+      "moods": [
+        "tense",
+        "technical",
+        "urgent"
+      ],
+      "intensity": "medium",
+      "description": "Verified CC0 studio asset (glitch-trans)",
+      "license": "CC0-1.0",
+      "durationSec": 0.8,
+      "compliance": "PASS",
+      "spectralFlatness": 0.772
+    },
+    {
+      "id": "ext-studio-impact-deep",
+      "src": "sfx/studio/impact-deep.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "impact",
+        "reveal",
+        "collapse",
+        "milestone"
+      ],
+      "moods": [
+        "dramatic",
+        "tense",
+        "authoritative"
+      ],
+      "intensity": "strong",
+      "description": "Verified CC0 studio asset (impact-deep)",
+      "license": "CC0-1.0",
+      "durationSec": 1.6,
+      "compliance": "PASS",
+      "spectralFlatness": 0.679
+    },
+    {
+      "id": "ext-studio-impact-soft",
+      "src": "sfx/studio/impact-soft.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "land",
+        "settle",
+        "appear",
+        "subtle-hit"
+      ],
+      "moods": [
+        "calm",
+        "authoritative",
+        "clean"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (impact-soft)",
+      "license": "CC0-1.0",
+      "durationSec": 0.271,
+      "compliance": "PASS",
+      "spectralFlatness": 0.41
+    },
+    {
+      "id": "ext-studio-phone-scroll",
+      "src": "sfx/studio/phone-scroll.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "scroll",
+        "feed",
+        "mobile",
+        "web",
+        "browse",
+        "list"
+      ],
+      "moods": [
+        "clean",
+        "practical",
+        "light"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (phone-scroll)",
+      "license": "CC0-1.0",
+      "durationSec": 0.955,
+      "compliance": "PASS",
+      "spectralFlatness": 0.851
+    },
+    {
+      "id": "ext-studio-rewind-erase",
+      "src": "sfx/studio/rewind-erase.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "rewind",
+        "time-back",
+        "history",
+        "undo",
+        "retro"
+      ],
+      "moods": [
+        "curious",
+        "historical",
+        "dynamic"
+      ],
+      "intensity": "medium",
+      "description": "Verified CC0 studio asset (rewind-erase)",
+      "license": "CC0-1.0",
+      "durationSec": 0.7,
+      "compliance": "PASS",
+      "spectralFlatness": 0.602
+    },
+    {
+      "id": "ext-studio-swipe",
+      "src": "sfx/studio/swipe.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "swipe",
+        "ui-slide",
+        "card",
+        "transition"
+      ],
+      "moods": [
+        "clean",
+        "dynamic",
+        "practical"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (swipe)",
+      "license": "CC0-1.0",
+      "durationSec": 0.836,
+      "compliance": "PASS",
+      "spectralFlatness": 0.248
+    },
+    {
+      "id": "ext-studio-switch-click",
+      "src": "sfx/studio/switch-click.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "switch",
+        "toggle",
+        "lamp",
+        "light",
+        "setting",
+        "enable"
+      ],
+      "moods": [
+        "technical",
+        "practical",
+        "clean"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (switch-click)",
+      "license": "CC0-1.0",
+      "durationSec": 0.099,
+      "compliance": "PASS",
+      "spectralFlatness": 0.236
+    },
+    {
+      "id": "ext-studio-typing",
+      "src": "sfx/studio/typing.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "typing",
+        "code",
+        "search",
+        "terminal",
+        "keyboard",
+        "write"
+      ],
+      "moods": [
+        "technical",
+        "focused",
+        "instructional"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (typing)",
+      "license": "CC0-1.0",
+      "durationSec": 1.0,
+      "compliance": "PASS",
+      "spectralFlatness": 0.501
+    },
+    {
+      "id": "ext-studio-water-drop",
+      "src": "sfx/studio/water-drop.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "drop",
+        "water",
+        "liquid",
+        "pop-organic"
+      ],
+      "moods": [
+        "light",
+        "clean",
+        "curious"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (water-drop)",
+      "license": "CC0-1.0",
+      "durationSec": 0.24,
+      "compliance": "PASS",
+      "spectralFlatness": 0.221
+    },
+    {
+      "id": "ext-studio-whip-pan",
+      "src": "sfx/studio/whip-pan.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "transition",
+        "whip",
+        "fast-cut",
+        "camera-move"
+      ],
+      "moods": [
+        "energetic",
+        "dynamic"
+      ],
+      "intensity": "medium",
+      "description": "Verified CC0 studio asset (whip-pan)",
+      "license": "CC0-1.0",
+      "durationSec": 0.279,
+      "compliance": "PASS",
+      "spectralFlatness": 0.452
+    },
+    {
+      "id": "ext-studio-zoom-through",
+      "src": "sfx/studio/zoom-through.wav",
+      "category": "cinematic",
+      "environments": [],
+      "actions": [
+        "zoom",
+        "portal",
+        "deep-transition",
+        "camera-push"
+      ],
+      "moods": [
+        "dramatic",
+        "dynamic",
+        "curious"
+      ],
+      "intensity": "medium",
+      "description": "Verified CC0 studio asset (zoom-through)",
+      "license": "CC0-1.0",
+      "durationSec": 0.9,
+      "compliance": "PASS",
+      "spectralFlatness": 0.544
+    },
+    {
+      "id": "ext-tech-laptop-keyboard-work",
+      "src": "sfx/tech/laptop-keyboard-work.wav",
+      "category": "foley",
+      "environments": [],
+      "actions": [
+        "typing",
+        "code",
+        "programming",
+        "developer",
+        "keyboard",
+        "search"
+      ],
+      "moods": [
+        "focused",
+        "technical",
+        "instructional"
+      ],
+      "intensity": "subtle",
+      "description": "Verified CC0 studio asset (laptop-keyboard-work)",
+      "license": "CC0-1.0",
+      "durationSec": 3.799,
+      "compliance": "PASS",
+      "spectralFlatness": 0.752
+    }
+  ],
+  "quarantinedLegacyAssets": [
+    {
+      "src": "sfx/codera/bass-swell.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['bass-swell']"
+      ]
+    },
+    {
+      "src": "sfx/codera/boom-sub.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Harmonic musical/tonal signature detected (harmonic_ratio=0.70, sustained=0.30s, p90_prom=87.4dB)."
+      ]
+    },
+    {
+      "src": "sfx/codera/chime-bright.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['chime']"
+      ]
+    },
+    {
+      "src": "sfx/codera/drop-sub.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Harmonic musical/tonal signature detected (harmonic_ratio=1.00, sustained=0.36s, p90_prom=87.9dB)."
+      ]
+    },
+    {
+      "src": "sfx/codera/hit-sub.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Harmonic musical/tonal signature detected (harmonic_ratio=1.00, sustained=0.38s, p90_prom=83.2dB)."
+      ]
+    },
+    {
+      "src": "sfx/codera/notify-ring.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['notify-ring']"
+      ]
+    },
+    {
+      "src": "sfx/codera/pop-trio-up.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['pop-trio']"
+      ]
+    },
+    {
+      "src": "sfx/codera/pop-warm.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Sustained pitched tone / instrument-like resonance detected (tonal_ratio=0.75, median_prom=58.3dB, flatness=0.089)."
+      ]
+    },
+    {
+      "src": "sfx/codera/shimmer-cascade.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['shimmer']"
+      ]
+    },
+    {
+      "src": "sfx/codera/typing-burst.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Harmonic musical/tonal signature detected (harmonic_ratio=0.77, sustained=0.51s, p90_prom=63.3dB)."
+      ]
+    },
+    {
+      "src": "sfx/codera/ui-chord.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['chord']",
+        "Harmonic musical/tonal signature detected (harmonic_ratio=1.00, sustained=0.28s, p90_prom=94.4dB)."
+      ]
+    },
+    {
+      "src": "sfx/codera/whoosh-impact.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Harmonic musical/tonal signature detected (harmonic_ratio=0.40, sustained=0.41s, p90_prom=84.5dB)."
+      ]
+    },
+    {
+      "src": "sfx/codera/whoosh-lock.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Harmonic musical/tonal signature detected (harmonic_ratio=0.42, sustained=0.41s, p90_prom=52.8dB)."
+      ]
+    },
+    {
+      "src": "sfx/studio/ding.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['ding']"
+      ]
+    },
+    {
+      "src": "sfx/studio/glass-chime.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['chime']",
+        "Sustained pitched tone / instrument-like resonance detected (tonal_ratio=1.00, median_prom=94.1dB, flatness=0.003)."
+      ]
+    },
+    {
+      "src": "sfx/studio/heavy-thud.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Harmonic musical/tonal signature detected (harmonic_ratio=0.82, sustained=0.19s, p90_prom=57.0dB)."
+      ]
+    },
+    {
+      "src": "sfx/studio/impact-hit.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Harmonic musical/tonal signature detected (harmonic_ratio=0.86, sustained=0.90s, p90_prom=56.5dB)."
+      ]
+    },
+    {
+      "src": "sfx/studio/phone-notify.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['phone-notify']",
+        "Sustained pitched tone / instrument-like resonance detected (tonal_ratio=1.00, median_prom=69.5dB, flatness=0.038)."
+      ]
+    },
+    {
+      "src": "sfx/studio/pop.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Sustained pitched tone / instrument-like resonance detected (tonal_ratio=1.00, median_prom=48.5dB, flatness=0.131)."
+      ]
+    },
+    {
+      "src": "sfx/studio/riser.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['riser']",
+        "Harmonic musical/tonal signature detected (harmonic_ratio=1.00, sustained=1.43s, p90_prom=66.8dB)."
+      ]
+    },
+    {
+      "src": "sfx/studio/short-riser.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['short-riser']"
+      ]
+    },
+    {
+      "src": "sfx/studio/slice-chop.wav",
+      "verdict": "UNCERTAIN_FALLBACK_SILENCE",
+      "reasons": [
+        "Borderline tonal prominence (tonal_ratio=0.56, p90_prom=45.5dB); defaulting to silence/natural ambience per strict policy."
+      ]
+    },
+    {
+      "src": "sfx/studio/swoosh-short.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Harmonic musical/tonal signature detected (harmonic_ratio=1.00, sustained=0.23s, p90_prom=115.8dB)."
+      ]
+    },
+    {
+      "src": "sfx/tech/clock-ticking-steady.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Stable sustained musical pitch detected (stability=0.92, sustained=0.30s)."
+      ]
+    },
+    {
+      "src": "sfx/tech/logo-silk-bloom.wav",
+      "verdict": "REJECT_MUSICAL",
+      "reasons": [
+        "Forbidden musical/instrument metadata token(s): ['bloom']"
+      ]
+    }
+  ]
+}

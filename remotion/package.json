@@ -19,7 +19,13 @@
     "tts:yemeni": "python3 ../tools/scripts/gemini_tts_yemeni.py",
     "script:analyze": "python3 ../tools/scripts/analyze_script.py",
     "assets:rebuild": "python3 ../tools/scripts/asset_registry.py --rebuild",
-    "assets:audit": "python3 ../tools/scripts/asset_registry.py --audit"
+    "assets:audit": "python3 ../tools/scripts/asset_registry.py --audit",
+    "sound:library": "python3 ../tools/scripts/sound_library.py --build",
+    "sound:plan": "python3 ../tools/scripts/sound_design.py",
+    "sound:audit": "python3 ../tools/scripts/sound_design.py --audit",
+    "sound:check": "python3 ../tools/scripts/sound_compliance.py --check",
+    "sound:acquire": "python3 ../tools/scripts/sound_library.py --acquire",
+    "sound:register": "python3 ../tools/scripts/sound_library.py --register"
   },
   "dependencies": {
     "@react-three/fiber": "^8.17.10",

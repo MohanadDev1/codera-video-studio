@@ -93,60 +93,135 @@ DIRECTION_SIGNALS: dict[str, list[str]] = {
 
 TECHNIQUE_POOLS: dict[str, list[dict[str, str]]] = {
     "historical-tech": [
-        {"component": "AnimatedMapTimeline", "motion": "Animated vector map trajectory & historical timeline scrubber", "camera": "high-angle orbital push-in"},
-        {"component": "RealisticWebShowcase", "motion": "Verified archival/official announcement zoom with spotlight & cursor", "camera": "3D angled editorial dolly"},
-        {"component": "ExplodedTechAssembly", "motion": "3D-perspective exploded hardware/component assembly & disassembly", "camera": "isometric parallax orbit"},
-        {"component": "KineticDataFlow", "motion": "Animated historical network & milestone node progression", "camera": "dynamic lateral track"},
-        {"component": "EditorialCollageStage", "motion": "Layered archival artifacts & realistic objects with parallax depth", "camera": "macro depth-of-field glide"},
-        {"component": "MorphingGeometryStage", "motion": "Atmospheric environmental lighting & smooth geometric transformation", "camera": "crane-down cinematic sweep"},
+        {"component": "Cinematic3DCommercialCanvas", "motion": "Genuine 3D PBR hero hardware/object commercial reveal with moving softbox reflections & beveled edges", "camera": "low-angle hero orbit"},
+        {"component": "ExplodedTechAssembly", "motion": "3D PBR exploded mechanical/hardware assembly & reassembly with realistic metallic depth", "camera": "isometric parallax orbit"},
+        {"component": "RealisticWebShowcase", "motion": "Authentic archival interface & official brand artifact inside a 3D beveled device with realistic cursor", "camera": "3D angled editorial dolly"},
+        {"component": "AnimatedMapTimeline", "motion": "3D spatial globe/map trajectory & chronological milestone sweep with volumetric depth", "camera": "high-angle orbital push-in"},
+        {"component": "Cinematic3DCommercialCanvas", "motion": "Physical 3D collision, gravity drop, or environmental reaction (steam/debris/refraction)", "camera": "macro depth-of-field tracking"},
+        {"component": "KineticDataFlow", "motion": "3D luminous physical signal conduits & volumetric node cascade", "camera": "dynamic lateral track"},
     ],
     "programming-explainer": [
-        {"component": "AnimatedCodeBlock", "motion": "Token-by-token live code execution highlight & call-stack trace", "camera": "focused macro dolly"},
-        {"component": "KineticDataFlow", "motion": "Physics-driven algorithm/data-structure node & packet animation", "camera": "overhead schematic glide"},
-        {"component": "ArchitectureDiagram", "motion": "Multi-layer system architecture signal routing & state transitions", "camera": "3D tilted perspective pan"},
-        {"component": "AnimatedTerminal", "motion": "Real-time CLI command & test verification flow", "camera": "tight editorial push"},
-        {"component": "TechComparisonSplit", "motion": "Animated visual before/after execution contrast (zero text clutter)", "camera": "split-plane parallax"},
-        {"component": "ExplodedTechAssembly", "motion": "Stack-layer exploded view (runtime, memory, I/O separation)", "camera": "isometric depth orbit"},
+        {"component": "Cinematic3DCommercialCanvas", "motion": "3D physical spatial model of data structures, memory blocks, or execution pipelines in PBR glass & metal", "camera": "macro close-up push"},
+        {"component": "AnimatedCodeBlock", "motion": "Crisp live code execution trace paired with 3D spatial state visualization", "camera": "focused macro dolly"},
+        {"component": "KineticDataFlow", "motion": "Physics-driven 3D packet/token flow with momentum & collision handoffs", "camera": "overhead schematic glide"},
+        {"component": "ExplodedTechAssembly", "motion": "Layered 3D stack separation (runtime, memory, network) with studio rim lighting", "camera": "isometric depth orbit"},
+        {"component": "ArchitectureDiagram", "motion": "Multi-layer 3D architectural routing & live physical state transitions", "camera": "3D tilted perspective pan"},
+        {"component": "AnimatedTerminal", "motion": "Authentic live terminal execution inside a realistic 3D glass display frame", "camera": "tight editorial push"},
     ],
     "ai-tool-tutorial": [
-        {"component": "RealisticWebShowcase", "motion": "Authentic browser-captured official UI with smooth scroll, zoom & cursor clicks", "camera": "3D desktop perspective glide"},
-        {"component": "DeviceMockup3D", "motion": "Realistic rotating smartphone/desktop frame showcasing live interface", "camera": "angled 3D parallax"},
-        {"component": "KineticDataFlow", "motion": "Official brand crests connected by animated multi-tool workflow conduits", "camera": "orbital constellation zoom"},
-        {"component": "ExplodedTechAssembly", "motion": "Layered plugin/extension architecture snapping into core IDE", "camera": "exploded 3D assembly"},
-        {"component": "ArchitectureDiagram", "motion": "Animated multi-model routing & autonomous verification loop", "camera": "dynamic tracking pan"},
-        {"component": "MorphingGeometryStage", "motion": "Clean geometric transition & iconographic visual cue", "camera": "push-through depth"},
+        {"component": "RealisticWebShowcase", "motion": "Authentic browser-captured official UI inside realistic 3D device hardware with cursor & scroll", "camera": "3D desktop perspective glide"},
+        {"component": "Cinematic3DCommercialCanvas", "motion": "3D PBR hardware/module product reveal with moving studio softbox reflections & rim light", "camera": "orbital product reveal"},
+        {"component": "DeviceMockup3D", "motion": "Realistic beveled 3D smartphone/desktop frame with glass reflections showcasing live UI", "camera": "angled 3D parallax"},
+        {"component": "ExplodedTechAssembly", "motion": "3D modular plugin/extension blocks physically snapping into the core workspace", "camera": "exploded 3D assembly"},
+        {"component": "KineticDataFlow", "motion": "Official brand crests linked by 3D physical light-conduit workflow routing", "camera": "orbital constellation zoom"},
+        {"component": "ArchitectureDiagram", "motion": "Animated multi-model routing & autonomous verification loop in 3D space", "camera": "dynamic tracking pan"},
     ],
     "intro-promo": [
-        {"component": "MorphingGeometryStage", "motion": "Original morphing 3D light portal & volumetric depth planes", "camera": "dramatic low-angle push-in"},
-        {"component": "ExplodedTechAssembly", "motion": "Original rapid hardware/circuit assembly bursting into motion", "camera": "high-energy kinetic orbit"},
-        {"component": "AnimatedMapTimeline", "motion": "Original global coordinates & time-rewind vector arcs", "camera": "sweeping aerial crane"},
-        {"component": "KineticDataFlow", "motion": "Original high-contrast signal cascades & luminous node bursts", "camera": "rapid tracking sweep"},
-        {"component": "ThreeGlassStage", "motion": "Original real-time 3D glass prism & dynamic reflection stage", "camera": "360-degree depth arc"},
-        {"component": "DeviceMockup3D", "motion": "Original atmospheric device silhouette with volumetric light emergence", "camera": "macro cinematic dolly"},
+        {"component": "Cinematic3DCommercialCanvas", "motion": "Original commercial-grade 3D PBR hero object sequence with speed-ramp macro reveal & volumetric light", "camera": "speed-ramp push-in"},
+        {"component": "ExplodedTechAssembly", "motion": "Original rapid 3D precision hardware assembly snapping together with physical inertia", "camera": "high-energy kinetic orbit"},
+        {"component": "ThreeGlassStage", "motion": "Original real-time 3D optical glass prism refraction & dynamic reflection stage", "camera": "360-degree depth arc"},
+        {"component": "Cinematic3DCommercialCanvas", "motion": "Original 3D physical destruction/shatter or environmental steam/particle reveal", "camera": "dramatic low-angle sweep"},
+        {"component": "KineticDataFlow", "motion": "Original high-contrast 3D signal cascades & volumetric depth bursts", "camera": "rapid tracking sweep"},
+        {"component": "DeviceMockup3D", "motion": "Original atmospheric 3D device silhouette emerging from rim light", "camera": "macro cinematic dolly"},
     ],
     "tech-concept": [
-        {"component": "ExplodedTechAssembly", "motion": "Exploded-view 3D hardware/layer disassembly & reassembly", "camera": "isometric 3D orbit"},
-        {"component": "MorphingGeometryStage", "motion": "Smooth SVG/3D shape morphing metaphor for abstract concept", "camera": "centered depth push"},
-        {"component": "KineticDataFlow", "motion": "Physics-based packet, token, or encryption stream visualization", "camera": "lateral tracking camera"},
-        {"component": "ThreeGlassStage", "motion": "Interactive 3D translucent geometric object with dynamic lighting", "camera": "slow dramatic orbit"},
-        {"component": "ArchitectureDiagram", "motion": "Animated layered technical diagram with live state pulses", "camera": "angled perspective glide"},
-        {"component": "AnimatedMapTimeline", "motion": "Global infrastructure & distributed network node simulation", "camera": "orbital zoom"},
+        {"component": "Cinematic3DCommercialCanvas", "motion": "Realistic 3D PBR physical metaphor translating abstract tech into tangible glass/metal/liquid motion", "camera": "macro close-up orbit"},
+        {"component": "ExplodedTechAssembly", "motion": "Exploded-view 3D hardware/layer disassembly & precision reassembly", "camera": "isometric 3D orbit"},
+        {"component": "ThreeGlassStage", "motion": "Real-time 3D optical glass & brushed metal refractive transformation", "camera": "slow dramatic orbit"},
+        {"component": "KineticDataFlow", "motion": "Physics-based 3D packet, token, or encryption stream visualization", "camera": "lateral tracking camera"},
+        {"component": "ArchitectureDiagram", "motion": "Layered 3D technical system diagram with realistic depth shadows", "camera": "angled perspective glide"},
+        {"component": "AnimatedMapTimeline", "motion": "Global 3D infrastructure & distributed network node simulation", "camera": "orbital zoom"},
     ],
 }
 
+CAMERA_MODE_CYCLE = [
+    "macro-closeup",
+    "orbital-reveal",
+    "dolly-in",
+    "low-angle-hero",
+    "dynamic-tracking",
+    "overhead-flatlay",
+    "speed-ramp-push",
+    "dolly-out",
+]
+
+EMOTION_TO_LIGHTING: dict[str, str] = {
+    "curiosity-hook": "dramatic-rim",
+    "tension-friction": "moody-contrast",
+    "breakthrough-spark": "cyber-teal",
+    "scale-payoff": "studio-clean",
+    "audience-engagement": "warm-tungsten",
+    "resolution-brand": "studio-clean",
+    "progression-detail": "studio-clean",
+}
+
 TRANSITION_CYCLE = [
-    "punchZoomTransition",
-    "parallaxTransition",
-    "whipPanOfficialTransition",
-    "motionBlurTransition",
+    "speedRampTransition",
     "rotation3dTransition",
-    "splitScreenTransition",
     "flyThroughTransition",
+    "graphicMatchCutTransition",
+    "motionBlurTransition",
+    "parallaxTransition",
     "zoomThroughTransition",
+    "whipPanOfficialTransition",
 ]
 
 YEAR_RE = re.compile(r"\b(19\d{2}|20[0-2]\d)\b")
 ASCII_ENTITY_RE = re.compile(r"\b[A-Z][A-Za-z0-9.+_-]{1,24}(?:\s+[A-Z][A-Za-z0-9.+_-]{1,20})?\b")
+
+
+def infer_pbr_materials(phrase: str, emotion: str) -> list[str]:
+    """Select physically accurate PBR material presets based on the actual objects in the phrase."""
+    low = phrase.lower()
+    mats: list[str] = []
+    if any(k in low for k in ("قهوة", "شاي", "ماء", "سائل", "إبريق", "coffee", "liquid", "water")):
+        mats.extend(["opticalGlass", "darkLiquid", "glossyCeramic"])
+    if any(k in low for k in ("زجاج", "شاشة", "عدسة", "كاميرا", "لمبة", "ضوء", "glass", "lens", "camera", "screen")):
+        mats.extend(["opticalGlass", "anodizedTitanium"])
+    if any(k in low for k in ("هاتف", "جوال", "آيفون", "حاسوب", "كمبيوتر", "معالج", "شريحة", "سيرفر", "hardware", "phone", "server")):
+        mats.extend(["brushedMetal", "anodizedTitanium", "polishedChrome"])
+    if any(k in low for k in ("بلاستيك", "باركود", "مصنع", "سيارة", "أداة", "جهاز", "plastic", "factory")):
+        mats.extend(["mattePolycarbonate", "brushedMetal"])
+    if any(k in low for k in ("كوديرا", "تقنية", "ذكاء", "شبكة", "كود", "api", "ai", "cloud")):
+        mats.extend(["coderaTealMetal", "opticalGlass"])
+    if not mats:
+        mats = ["brushedMetal", "opticalGlass"] if emotion in ("curiosity-hook", "scale-payoff") else ["anodizedTitanium", "coderaTealMetal"]
+    # Deduplicate preserving order (max 3 materials per scene)
+    seen: set[str] = set()
+    return [m for m in mats if not (m in seen or seen.add(m))][:3]
+
+
+def infer_physics_interaction(phrase: str, emotion: str, idx: int) -> str:
+    """Assign a realistic physical behavior matched to the scene's content and tension."""
+    low = phrase.lower()
+    if any(k in low for k in ("انهيار", "تحطم", "خسر", "تفكك", "عطل", "خطأ", "500", "404", "crash", "break", "shatter")):
+        return "fracture-debris (seeded shatter shards, gravity arc, floor bounce & camera micro-shake)"
+    if any(k in low for k in ("قهوة", "شاي", "بخار", "ماء", "سائل", "إبريق", "مطر", "coffee", "steam", "liquid")):
+        return "liquid-steam (translucent liquid ripple & rising buoyant steam/vapor plume)"
+    if any(k in low for k in ("اصطدام", "منافسة", "صفقة", "مليار", "تحوّل", "فجأة", "impact", "collision", "vs")):
+        return "collision-impact (two-body momentum transfer, weighted recoil & damped impact shake)"
+    if any(k in low for k in ("سقط", "نزل", "ظهر", "أطلق", "بناء", "تركيب", "تجمع", "drop", "launch", "assemble")):
+        return "gravity-bounce (9.81 m/s² drop, inertial weight, surface restitution bounce & settle)"
+    if any(k in low for k in ("تقسم", "مراحل", "أداة", "إضافة", "نظام", "برمج", "خوارزمية", "architecture", "module")):
+        return "mechanical-assembly (precision 3D component alignment with weighted spring inertia)"
+    if idx == 0 or emotion == "scale-payoff":
+        return "speed-ramp-reveal (accelerated 3D commercial hero reveal into macro detail hold)"
+    return "inertia-orbit (smooth weighted 3D orbital motion with realistic reflection sweep)"
+
+
+def infer_3d_environment(phrase: str, direction: str) -> str:
+    low = phrase.lower()
+    if any(k in low for k in ("مختبر", "جامعة", "قهوة", "مكتب", "باحث", "lab", "campus", "office")):
+        return "Atmospheric 3D research lab workbench with warm tungsten practical lamp, depth-of-field hardware & reflective dark glass"
+    if any(k in low for k in ("سيرفر", "شبكة", "سحابة", "404", "api", "server", "cloud", "internet")):
+        return "Deep 3D dark-studio architectural data chamber with volumetric turquoise rim beams & reflective obsidian floor"
+    if any(k in low for k in ("مصنع", "سيارات", "باركود", "factory", "industrial")):
+        return "Precision 3D industrial inspection stage with brushed steel conveyors, overhead softboxes & atmospheric dust"
+    if any(k in low for k in ("عالم", "عالمية", "أستراليا", "بريطانيا", "اليابان", "سان فرانسيسكو", "global")):
+        return "Expansive 3D orbital studio void with realistic atmospheric depth haze, rim lighting & glowing geographic vectors"
+    if direction == "ai-tool-tutorial":
+        return "Minimalist commercial 3D product desk with softbox reflections, beveled glass device & clean studio shadow falloff"
+    return "High-end dark-teal commercial 3D cyclorama studio with overhead strip softboxes, subtle volumetric mist & reflective floor"
 
 
 def split_meaningful_phrases(script: str) -> list[str]:
@@ -216,13 +291,13 @@ def detect_beat_emotion(phrase: str, idx: int, total: int) -> str:
         return "curiosity-hook"
     if idx == total - 1:
         return "resolution-brand"
-    if any(k in phrase for k in ["مشكلة", "خطأ", "أخطاء", "خسائر", "انهيار", "صعب", "ما كانش"]):
+    if any(k in phrase for k in ["مشكلة", "خطأ", "أخطاء", "خسائر", "انهيار", "صعب", "ما كانش", "تخسر"]):
         return "tension-friction"
-    if any(k in phrase for k in ["فكرة", "حل", "اكتشف", "اختراع", "شرارة", "بسيطة"]):
+    if any(k in phrase for k in ["فكرة", "حل", "اكتشف", "اختراع", "شرارة", "بسيطة", "ابتكار"]):
         return "breakthrough-spark"
-    if any(k in phrase for k in ["مليار", "ملايين", "العالم", "عالمية", "إمبراطوريات", "أطلقوا"]):
+    if any(k in phrase for k in ["مليار", "ملايين", "مليون", "العالم", "عالمية", "إمبراطوريات", "أطلقوا"]):
         return "scale-payoff"
-    if any(k in phrase for k in ["فكر", "تخيل", "تستحق", "تابع", "اكتب"]):
+    if any(k in phrase for k in ["فكر", "تخيل", "تخيّل", "تستحق", "تابع", "اكتب", "تتذكر"]):
         return "audience-engagement"
     return "progression-detail"
 
@@ -238,10 +313,12 @@ def load_previous_signatures(exclude_slug: str) -> list[dict[str, Any]]:
         if sb_json.exists():
             try:
                 data = json.loads(sb_json.read_text(encoding="utf-8"))
+                first_beat = (data.get("beats") or [{}])[0]
                 sigs.append({
                     "slug": pdir.name,
                     "artDirection": data.get("artDirection"),
-                    "openingComponent": (data.get("beats") or [{}])[0].get("component"),
+                    "openingComponent": first_beat.get("component"),
+                    "openingCamera": first_beat.get("cameraMode"),
                     "conceptFingerprint": data.get("conceptFingerprint"),
                 })
             except Exception:
@@ -256,9 +333,10 @@ def build_storyboard(slug: str, script: str, envelope_path: Path | None = None) 
     phrases = split_meaningful_phrases(script)
     prev_sigs = load_previous_signatures(slug)
     used_openings = {s.get("openingComponent") for s in prev_sigs if s.get("openingComponent")}
+    used_cameras = {s.get("openingCamera") for s in prev_sigs[-3:] if s.get("openingCamera")}
 
     pool = list(TECHNIQUE_POOLS[direction])
-    # Rotate starting technique deterministically by slug hash & avoid matching the most recent opening
+    # Rotate starting technique & camera deterministically by slug hash & avoid matching recent openings
     seed = int(hashlib.sha256(f"{slug}:{script[:80]}".encode("utf-8")).hexdigest()[:8], 16)
     offset = seed % len(pool)
     pool = pool[offset:] + pool[:offset]
@@ -266,6 +344,15 @@ def build_storyboard(slug: str, script: str, envelope_path: Path | None = None) 
         for i in range(1, len(pool)):
             if pool[i]["component"] not in used_openings:
                 pool[0], pool[i] = pool[i], pool[0]
+                break
+
+    cam_pool = list(CAMERA_MODE_CYCLE)
+    cam_offset = (seed // 7) % len(cam_pool)
+    cam_pool = cam_pool[cam_offset:] + cam_pool[:cam_offset]
+    if cam_pool[0] in used_cameras:
+        for i in range(1, len(cam_pool)):
+            if cam_pool[i] not in used_cameras:
+                cam_pool[0], cam_pool[i] = cam_pool[i], cam_pool[0]
                 break
 
     total_dur_sec: float | None = None
@@ -283,6 +370,7 @@ def build_storyboard(slug: str, script: str, envelope_path: Path | None = None) 
     beats: list[dict[str, Any]] = []
     cursor = 0.0
     prev_comp = None
+    prev_cam = None
 
     for idx, phrase in enumerate(phrases):
         w_count = max(1, len(phrase.split()))
@@ -296,25 +384,25 @@ def build_storyboard(slug: str, script: str, envelope_path: Path | None = None) 
         beat_years = YEAR_RE.findall(phrase)
         ascii_terms = ASCII_ENTITY_RE.findall(phrase)
 
-        # Context-aware technique selection (never repeat immediately preceding component)
+        # Context-aware technique selection (prioritizing genuine 3D commercial animation & authentic UI demos)
         chosen = None
         if beat_platforms and prev_comp != "RealisticWebShowcase":
             chosen = {
                 "component": "RealisticWebShowcase",
-                "motion": f"Authentic captured interface & official logo demo for {', '.join(p['name'] for p in beat_platforms)} with smooth zoom, scroll & cursor",
+                "motion": f"Authentic captured interface & official logo inside realistic 3D beveled device for {', '.join(p['name'] for p in beat_platforms)} with smooth cursor & glass reflections",
                 "camera": "3D angled perspective dolly",
+            }
+        elif emotion == "tension-friction" and prev_comp != "Cinematic3DCommercialCanvas":
+            chosen = {
+                "component": "Cinematic3DCommercialCanvas",
+                "motion": "Cinematic 3D PBR physical tension/collision or fracture response with moody rim lighting & micro-shake",
+                "camera": "dramatic macro tracking push",
             }
         elif beat_years and prev_comp != "AnimatedMapTimeline":
             chosen = {
                 "component": "AnimatedMapTimeline",
-                "motion": f"Animated historical vector map & timeline pulse highlighting {', '.join(beat_years)}",
+                "motion": f"3D spatial trajectory & historical timeline sweep highlighting {', '.join(beat_years)}",
                 "camera": "orbital tracking push-in",
-            }
-        elif emotion == "tension-friction" and prev_comp != "ExplodedTechAssembly":
-            chosen = {
-                "component": "ExplodedTechAssembly",
-                "motion": "Animated system-layer tension, fault isolation & hardware/architecture disassembly",
-                "camera": "tight dramatic isometric tilt",
             }
         else:
             for cand in pool:
@@ -322,13 +410,22 @@ def build_storyboard(slug: str, script: str, envelope_path: Path | None = None) 
                     chosen = cand
                     break
             chosen = chosen or pool[idx % len(pool)]
-            # Rotate pool so every segment gets a fresh composition
             pool = pool[1:] + pool[:1]
 
-        prev_comp = chosen["component"]
-        transition = TRANSITION_CYCLE[idx % len(TRANSITION_CYCLE)]
+        # Pick unique camera mode (NEVER repeat consecutive perspectives)
+        camera_mode = cam_pool[0]
+        if camera_mode == prev_cam and len(cam_pool) > 1:
+            camera_mode = cam_pool[1]
+        cam_pool = cam_pool[1:] + cam_pool[:1]
 
-        # Unique asset slot ID guarantees zero accidental reuse across scenes
+        lighting_preset = EMOTION_TO_LIGHTING.get(emotion, "studio-clean")
+        pbr_materials = infer_pbr_materials(phrase, emotion)
+        physics_sim = infer_physics_interaction(phrase, emotion, idx)
+        env_3d = infer_3d_environment(phrase, direction)
+
+        prev_comp = chosen["component"]
+        prev_cam = camera_mode
+        transition = TRANSITION_CYCLE[idx % len(TRANSITION_CYCLE)]
         asset_slot = f"{slug}-s{idx+1:02d}-{chosen['component'].lower()}"
 
         beats.append({
@@ -340,12 +437,18 @@ def build_storyboard(slug: str, script: str, envelope_path: Path | None = None) 
             "emotion": emotion,
             "component": chosen["component"],
             "motionTechnique": chosen["motion"],
-            "cameraDirection": chosen["camera"],
+            "cameraMode": camera_mode,
+            "cameraDirection": f"{camera_mode} ({chosen['camera']}; smooth accel/decel & rack focus)",
+            "lightingPreset": lighting_preset,
+            "pbrMaterials": pbr_materials,
+            "physicsInteraction": physics_sim,
+            "environment3D": env_3d,
             "transitionOut": transition,
             "mentionedPlatforms": [p["name"] for p in beat_platforms],
             "mentionedYears": beat_years,
             "technicalTerms": ascii_terms,
             "uniqueAssetSlot": asset_slot,
+            "visualSelfSufficiency": "Communicate concept visually through 3D PBR motion, materials & physics alone (no decorative text or cartoon presenters).",
             "cartoonCharactersAllowed": False,
         })
 
@@ -353,13 +456,31 @@ def build_storyboard(slug: str, script: str, envelope_path: Path | None = None) 
     outro_start = round(cursor, 2)
     outro_end = round(cursor + 3.0, 2)
     concept_fp = hashlib.sha256(
-        json.dumps([direction, [b["component"] for b in beats], [p["name"] for p in platforms]]).encode("utf-8")
+        json.dumps([
+            direction,
+            [b["component"] for b in beats],
+            [b["cameraMode"] for b in beats],
+            [p["name"] for p in platforms],
+        ]).encode("utf-8")
     ).hexdigest()[:12]
 
     unique_components = sorted({b["component"] for b in beats})
+    unique_cameras = sorted({b["cameraMode"] for b in beats})
     return {
-        "schemaVersion": "4.0",
+        "schemaVersion": "5.0",
         "slug": slug,
+        "visualDirectionPreset": "cinematic-3d-commercial-pbr",
+        "qualityBenchmark": {
+            "referenceProject": "codera-nokia-story",
+            "applyQualityStandards": [
+                "PBR material realism & surface imperfections",
+                "moving studio softbox & rim reflections",
+                "cinematic 3D camera choreography & speed ramps",
+                "realistic physics collisions, fractures & environmental reactions",
+                "dramatic visual product reveals",
+            ],
+            "copyBenchmarkObjectsOrStory": False,
+        },
         "artDirection": direction,
         "artDirectionScores": scores,
         "conceptFingerprint": concept_fp,
@@ -368,18 +489,23 @@ def build_storyboard(slug: str, script: str, envelope_path: Path | None = None) 
         "fps": 60,
         "resolution": "1080x1920",
         "strictRules": {
+            "cinematic3DPbrDefault": True,
+            "realisticLightingAndPhysics": True,
+            "visualOnlyComprehension": True,
             "zeroGeneratedOnScreenText": True,
-            "onlyMinimalCairoSubtitles": True,
+            "avoidUnnecessaryTextAndSubtitles": True,
             "cartoonCharactersForbidden": True,
             "noStaticSlideshowPrimary": True,
             "noRecycledAssets": True,
-            "backgroundMusicByDefault": False,
+            "strictNonMusicalAdaptiveSound": True,
             "outroMode": "logo-only",
         },
         "voiceover": {
             "provider": "gemini-tts",
             "model": "gemini-3.8-flash-tts",
             "defaultVoice": "voice_5n0j9opd1v04",
+            "secondaryVoice": "voice_px8ljy40eul5",
+            "dynamicPitchVariation": True,
         },
         "detectedPlatforms": platforms,
         "detectedYears": years,
@@ -387,6 +513,8 @@ def build_storyboard(slug: str, script: str, envelope_path: Path | None = None) 
             "totalBeats": len(beats),
             "uniqueMotionEngines": len(unique_components),
             "enginesUsed": unique_components,
+            "uniqueCameraModes": len(unique_cameras),
+            "cameraModesUsed": unique_cameras,
             "hookWithinFirstTwoSeconds": bool(beats and beats[0]["startSec"] <= 0.1),
             "maxBeatDurationSec": max((b["durationSec"] for b in beats), default=0.0),
         },
@@ -403,28 +531,31 @@ def build_storyboard(slug: str, script: str, envelope_path: Path | None = None) 
 
 def render_markdown(sb: dict[str, Any]) -> str:
     lines = [
-        f"# Storyboard — `{sb['slug']}` (CODERA Studio v4.0)",
+        f"# Storyboard — `{sb['slug']}` (CODERA Studio v5.0 — Cinematic 3D Commercial PBR)",
         "",
-        f"- **Content-Adaptive Art Direction:** `{sb['artDirection']}` (fingerprint: `{sb['conceptFingerprint']}`)",
+        f"- **Visual Direction Default:** `{sb['visualDirectionPreset']}` | **Content Adaptation:** `{sb['artDirection']}` (fingerprint: `{sb['conceptFingerprint']}`)",
+        f"- **Quality Benchmark:** `{sb['qualityBenchmark']['referenceProject']}` (rendering sophistication, PBR realism, lighting & physics only — NEVER copy its objects, scenes, or storyline)",
         f"- **Duration:** `{sb['estimatedNarrationSec']}s` narration + `3.0s` logo outro = `{sb['totalVideoSec']}s` @ `1080×1920 60fps`",
-        f"- **Motion Diversity:** `{sb['motionDiversity']['uniqueMotionEngines']}` distinct motion-graphics engines across `{sb['motionDiversity']['totalBeats']}` beats (`{', '.join(sb['motionDiversity']['enginesUsed'])}`)",
-        "- **Strict Policy:** ZERO cartoon characters/mascots/avatars, ZERO generated on-screen text (only minimal white Cairo 40px subtitles), ZERO recycled images, untouched CODERA `logo-only` outro, approved Voice #1 (`voice_5n0j9opd1v04`).",
+        f"- **3D & Camera Diversity:** `{sb['motionDiversity']['uniqueMotionEngines']}` distinct engines (`{', '.join(sb['motionDiversity']['enginesUsed'])}`) | `{sb['motionDiversity']['uniqueCameraModes']}` distinct camera modes (`{', '.join(sb['motionDiversity']['cameraModesUsed'])}`)",
+        "- **Strict Visual Policy:** Genuine 3D PBR materials & studio softbox lighting, realistic physics, understandable through visuals alone, ZERO cartoon presenters, ZERO decorative on-screen text, ZERO recycled scenes/templates, untouched CODERA `logo-only` outro.",
         "",
     ]
     if sb["detectedPlatforms"]:
-        lines.append("## Authentic Assets to Capture (Official Logos & Real Interfaces)")
+        lines.append("## Authentic Interfaces & Official Logos to Capture")
         for p in sb["detectedPlatforms"]:
             lines.append(f"- `{p['name']}` -> {p['officialUrl']}")
         lines.append("")
 
-    lines.append("## Timestamped Visual Beats (2–4s Progression)")
+    lines.append("## Timestamped Cinematic 3D Beats (Dynamic Camera, PBR, Lighting & Physics)")
     for b in sb["beats"]:
         lines.append(
-            f"{b['beatIndex']}. **{b['startSec']:05.2f}s–{b['endSec']:05.2f}s (`{b['component']}` · {b['emotion']})**  "
+            f"{b['beatIndex']}. **{b['startSec']:05.2f}s–{b['endSec']:05.2f}s (`{b['component']}` · `{b['cameraMode']}` · {b['emotion']})**"
         )
         lines.append(f"   - Narration: «{b['narration']}»")
-        lines.append(f"   - Motion: {b['motionTechnique']} | Camera: {b['cameraDirection']} | Transition: `{b['transitionOut']}`")
-        lines.append(f"   - Unique Asset Slot: `{b['uniqueAssetSlot']}`")
+        lines.append(f"   - 3D Environment: {b['environment3D']}")
+        lines.append(f"   - PBR Materials: `{', '.join(b['pbrMaterials'])}` | Lighting: `{b['lightingPreset']}`")
+        lines.append(f"   - Physics & Motion: {b['physicsInteraction']} | {b['motionTechnique']}")
+        lines.append(f"   - Camera: {b['cameraDirection']} | Transition: `{b['transitionOut']}` | Asset Slot: `{b['uniqueAssetSlot']}`")
     lines.append(
         f"\n**Outro (`{sb['outro']['startSec']:05.2f}s–{sb['outro']['endSec']:05.2f}s`):** `<SnappyStingOutro mode=\"logo-only\" />` (untouched CODERA logo, zero extra CTA text)."
     )
@@ -432,7 +563,7 @@ def render_markdown(sb: dict[str, Any]) -> str:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="CODERA Studio v4.0 Intelligent Script Analyzer & Storyboard Planner")
+    parser = argparse.ArgumentParser(description="CODERA Studio v5.0 Cinematic 3D Script Analyzer & Storyboard Planner")
     parser.add_argument("--slug", required=True, help="Target project slug (e.g. codera-my-topic)")
     parser.add_argument("--file", help="Path to UTF-8 narration script file")
     parser.add_argument("--text", help="Inline Arabic/English narration script")

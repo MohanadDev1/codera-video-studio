@@ -88,6 +88,24 @@ export interface StudioConfig {
     readonly onlySubtitlesAllowed?: boolean;
     readonly authenticWebDemonstrations?: boolean;
     readonly requireReferencesFolder?: boolean;
+    readonly cinematic3D?: {
+      readonly enabledByDefault: boolean;
+      readonly renderingEngine: string;
+      readonly physicsEngine: string;
+      readonly pbrRendering: boolean;
+      readonly beveledRoundedGeometry: boolean;
+      readonly surfaceImperfections: boolean;
+      readonly materials: readonly string[];
+      readonly cameraChoreography: readonly string[];
+      readonly lighting: readonly string[];
+      readonly physics: readonly string[];
+      readonly qualityBenchmark: {
+        readonly referenceProject: string;
+        readonly copyBenchmarkObjectsOrStory: boolean;
+      };
+    };
+    readonly visualOnlyComprehension?: boolean;
+    readonly avoidUnnecessaryTextAndSubtitles?: boolean;
     readonly preventRepetitiveDesigns?: boolean;
     readonly styleMix: {
       readonly mixedMediaEditorialCollage: number;

@@ -27,16 +27,17 @@ const REPO_ROOT = path.resolve(REMOTION_ROOT, '..');
 
 const CARTOON_CHAR_RE = /\b(cartoon character|mascot|virtual presenter|3d avatar|pixar character|disney character|branded human character)\b/i;
 const MOTION_ENGINE_NAMES = [
-  'AnimatedMapTimeline',
+  'Cinematic3DCommercialCanvas',
+  'ThreeGlassStage',
+  'DeviceMockup3D',
   'ExplodedTechAssembly',
+  'RealisticWebShowcase',
+  'AnimatedMapTimeline',
   'KineticDataFlow',
   'MorphingGeometryStage',
-  'RealisticWebShowcase',
   'AnimatedCodeBlock',
   'AnimatedTerminal',
   'ArchitectureDiagram',
-  'DeviceMockup3D',
-  'ThreeGlassStage',
   'EditorialCollageStage',
   'TechComparisonSplit',
 ];
@@ -158,6 +159,40 @@ function lintProject(slug, strictV4 = false) {
           }
         } catch {
           push('error', 'ASSET_AUDIT_FAILED', projDir, `Visual asset registry audit failed for ${slug}.`);
+        }
+      }
+    }
+
+    // 4. Strict Non-Musical Adaptive Sound Design Compliance Gate
+    const soundPlanPath = path.join(projDir, 'soundDesign.json');
+    const soundScript = path.join(REPO_ROOT, 'tools', 'scripts', 'sound_design.py');
+    if (fs.existsSync(soundPlanPath) && fs.existsSync(soundScript)) {
+      try {
+        execFileSync('python3', [soundScript, '--audit', slug], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+      } catch (err) {
+        const stdout = String(err?.stdout || '');
+        try {
+          const parsed = JSON.parse(stdout);
+          for (const iss of parsed.issues || []) {
+            push('error', iss.type || 'FORBIDDEN_MUSICAL_AUDIO', soundPlanPath, `${iss.role}: ${iss.message}`);
+          }
+        } catch {
+          push('error', 'SOUND_COMPLIANCE_FAILED', soundPlanPath, `Non-musical sound compliance audit failed for ${slug}.`);
+        }
+      }
+      // Also guard Main.tsx against accidentally importing quarantined musical/chime/chord/music SFX
+      if (fs.existsSync(mainTsx)) {
+        const mainSrc = fs.readFileSync(mainTsx, 'utf8');
+        const forbiddenAudioRef = mainSrc.match(
+          /\b(ui-chord|chime-bright|glass-chime|notify-ring|phone-notify|logo-silk-bloom|shimmer-cascade|bass-swell|ding\.wav|riser\.wav|short-riser\.wav|bgm|music)\b/i
+        );
+        if (forbiddenAudioRef) {
+          push(
+            'error',
+            'FORBIDDEN_MUSICAL_AUDIO_REF',
+            mainTsx,
+            `Forbidden musical/tonal audio reference "${forbiddenAudioRef[0]}" detected. Use only verified non-musical assets from adaptive-library/catalog.json or silence.`
+          );
         }
       }
     }

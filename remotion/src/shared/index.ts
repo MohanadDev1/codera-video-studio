@@ -61,6 +61,7 @@ export { SnappyStingOutro } from './SnappyStingOutro';
 export type { SnappyStingOutroProps } from './SnappyStingOutro';
 
 export {
+  AdaptiveSoundscapeTrack,
   DuckedAtmosphereBed,
   FadedSfxTrack,
   buildTransitionSfxCues,
@@ -70,6 +71,11 @@ export {
   resolveTransitionSfxAsset,
 } from './AudioEngine';
 export type {
+  AdaptiveAmbienceLayer,
+  AdaptiveSilenceZone,
+  AdaptiveSoundCue,
+  AdaptiveSoundDesignPlan,
+  AdaptiveSoundscapeTrackProps,
   AudioEnvelopeData,
   DuckedAtmosphereBedProps,
   FadedSfxTrackProps,
@@ -173,6 +179,20 @@ export {
   ExplodedTechAssembly,
   KineticDataFlow,
   MorphingGeometryStage,
+  PBR_MATERIAL_PRESETS,
+  createRoundedBoxGeometry,
+  createSurfaceImperfectionTexture,
+  StudioSoftboxEnvironment,
+  StudioCommercialLighting,
+  Atmospheric3DParticles,
+  CinematicCameraRig,
+  Cinematic3DCommercialCanvas,
+  createSeededRng,
+  computeSpeedRamp,
+  simulateGravityBounce,
+  simulateFractureDebris,
+  simulateSteamPlume,
+  computeImpactShake,
 } from './codera';
 export type {
   CoderaHookCardProps,
@@ -210,4 +230,16 @@ export type {
   ExplodedTechAssemblyProps,
   KineticDataFlowProps,
   MorphingGeometryStageProps,
+  CinematicCameraMode,
+  LightingPreset,
+  PbrMaterialPreset,
+  PbrMaterialSpec,
+  CinematicCameraRigProps,
+  Cinematic3DCommercialCanvasProps,
+  Vec3,
+  RigidBodyState,
+  GravityBounceParams,
+  FractureShardState,
+  FractureDebrisParams,
+  SteamParticleState,
 } from './codera';
